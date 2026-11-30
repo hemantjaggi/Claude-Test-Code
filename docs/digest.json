@@ -1,48 +1,82 @@
 {
-  "generated_at": "2026-11-29T03:10:05.955937+00:00",
+  "generated_at": "2026-11-30T03:39:02.037431+00:00",
   "categories": {
     "sports": [
       {
-        "title": "WWE Survivor Series 2026: Live results, analysis for WarGames",
-        "link": "https://www.espn.com/wwe/story/_/id/50584961/wwe-survivor-series-wargames-2026-live-results-analysis",
-        "source": "ESPN",
-        "time_ago": "1h ago",
-        "summary": "ESPN provides live updates from WWE's Survivor Series: WarGames from Daikin Park in Houston.",
+        "title": "Arsenal not at their best - but do they have realistic title rivals?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "7h ago",
+        "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
         "covered_by": [
-          "CBS Sports",
-          "ESPN"
+          "BBC Sport",
+          "CBS Sports"
         ]
       },
       {
-        "title": "Buckeyes' Smith adds to record books, makes Heisman case in blowout of Michigan",
-        "link": "https://www.espn.com/college-football/story/_/id/50622962/jeremiah-smith-sets-ohio-state-record-18th-touchdown",
-        "source": "ESPN",
-        "time_ago": "28m ago",
-        "summary": "After breaking the Ohio State record, Jeremiah Smith tied and then broke the Big Ten mark with his 20th TD catch of the season during a 45-0 rout of Michigan",
+        "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
+        "link": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
+        "source": "CBS Sports",
+        "time_ago": "2h ago",
+        "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
         "covered_by": [
-          "CBS Sports",
-          "ESPN"
+          "CBS Sports"
         ]
       },
       {
-        "title": "Riley touts USC after routing UCLA: 'I don't believe there's 12 better teams'",
-        "link": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout",
-        "source": "ESPN",
-        "time_ago": "32m ago",
-        "summary": "USC coach Lincoln Riley believes the Trojans belong among the top 12 teams in the country after routing rival UCLA.",
+        "title": "UK Championship match schedule, results & BBC TV coverage",
+        "link": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "3h ago",
+        "summary": "The 2026 UK Championship starts on Saturday in York - check out the match schedule, seeds, prize money, previous winners and BBC TV coverage times.",
         "covered_by": [
-          "CBS Sports",
-          "ESPN"
+          "BBC Sport"
+        ]
+      }
+    ],
+    "india": [
+      {
+        "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
+        "link": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
+        "source": "The Hindu",
+        "time_ago": "2h ago",
+        "summary": "Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026",
+        "covered_by": [
+          "NDTV",
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Some people see disputes as their 'ticket to power': PM Modi",
+        "link": "https://timesofindia.indiatimes.com/india/some-people-see-disputes-as-their-ticket-to-power-pm-modi/articleshow/136275981.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "'Wrote songs to unite', P 10",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "'Now is the time': PM Modi urges MPs to back women's quota ahead of Parliament showdown",
+        "link": "https://timesofindia.indiatimes.com/india/no-difference-in-women-goddesses-pm-modis-big-push-ahead-of-parliament-showdown-on-delimitation/articleshow/136279610.cms",
+        "source": "Times of India",
+        "time_ago": "41m ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
         ]
       }
     ],
     "ai": [
       {
-        "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-        "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
+        "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
         "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+        "time_ago": "4d ago",
+        "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -50,21 +84,21 @@
         ]
       },
       {
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+        "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
+        "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
         "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+        "time_ago": "4d ago",
+        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
         "covered_by": [
-          "TechCrunch",
-          "The Verge"
+          "Ars Technica",
+          "TechCrunch"
         ]
       },
       {
         "title": "Google rolls out new search homepage with AI chat history and no search button",
         "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
         "source": "Ars Technica",
-        "time_ago": "8d ago",
+        "time_ago": "9d ago",
         "summary": "Google search is making it even easier to access AI tools on the search page.",
         "covered_by": [
           "Ars Technica",
@@ -74,93 +108,47 @@
     ],
     "world": [
       {
-        "title": "Dozens reported killed in series of Myanmar air attacks",
-        "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+        "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
+        "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "9h ago",
-        "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+        "time_ago": "2h ago",
+        "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-        "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1d ago",
-        "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+        "title": "Over 1,000 migrants rescued off Greek coast",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "8h ago",
+        "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
         "covered_by": [
-          "BBC",
-          "CNN"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-        "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1d ago",
-        "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "1h ago",
+        "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
         "covered_by": [
-          "BBC",
-          "CNN"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "Gold price crash wipes $4 billion value; India\u2019s forex reserves at 16-week low",
-        "link": "https://timesofindia.indiatimes.com/business/india-business/gold-price-crash-drops-value-of-indias-gold-reserves-by-over-4-billion-in-a-week-dragging-indias-forex-reserves-to-a-16-week-low-of-700-90-billion/articleshow/136247901.cms",
-        "source": "Times of India",
-        "time_ago": "39m ago",
-        "summary": "The RBI's Weekly Statistical Supplement showed that the value of gold reserves fell by $4.095 billion to $94.519 billion during the reporting period. This is due to the crash in gold prices in the last few weeks. Foreign",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Man claims bike ran 10 km without petrol while chanting Hanuman Chalisa",
-        "link": "https://timesofindia.indiatimes.com/life-style/people/jo-log-hanuman-chalisa-ka-mazaak-udaate-hain-man-claims-his-motorcycle-ran-for-10-km-without-petrol-while-he-chanted-hanuman-chalisa-at-night-video-goes-viral/articleshow/136218139.cms",
-        "source": "Times of India",
-        "time_ago": "39m ago",
-        "summary": "Anuj recounted an extraordinary ordeal of riding his motorcycle for a full 10 km without any petrol. During this unusual escapade, he invoked the Hanuman Chalisa under the starlit sky, attributing his unwavering faith as",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Iran Used Starlink In Attacks On US Forces, Elon Musk Was 'Enraged': Report",
-        "link": "https://www.ndtv.com/world-news/us-iran-war-tehran-used-starlink-starshield-in-attacks-on-us-forces-elon-musk-was-enraged-report-12391013#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "52m ago",
-        "summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran's efforts against US forces, the Washington Post said in a report.",
-        "covered_by": [
-          "NDTV",
-          "Times of India"
+          "Al Jazeera"
         ]
       }
     ],
     "tech": [
       {
-        "title": "FCC approves SpaceX plan to put AI data centers in space",
-        "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
+        "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+        "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
         "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
+        "time_ago": "7h ago",
+        "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "covered_by": [
           "TechCrunch"
         ]
       },
@@ -168,8 +156,19 @@
         "title": "Is Alice Huang a spy or not?",
         "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
+        "time_ago": "3d ago",
         "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "source": "TechCrunch",
+        "time_ago": "3h ago",
+        "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
         "covered_by": [
           "TechCrunch"
         ]
@@ -177,5 +176,7 @@
     ]
   },
   "custom_topic": null,
-  "errors": []
+  "errors": [
+    "ESPN: no element found: line 1, column 0"
+  ]
 }
