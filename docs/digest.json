@@ -1,82 +1,80 @@
 {
-  "generated_at": "2026-11-30T03:39:02.037431+00:00",
+  "generated_at": "2026-12-01T11:06:40.102340+00:00",
   "categories": {
-    "sports": [
+    "world": [
       {
-        "title": "Arsenal not at their best - but do they have realistic title rivals?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "7h ago",
-        "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+        "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "20m ago",
+        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
         "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Raiders vs. Browns on Sunday Night Football",
-        "link": "https://www.cbssports.com/betting/news/week-12-nfl-betting-odds-totals-spreads-lines/",
-        "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Seahawks-49ers and Browns-Raiders on Sunday",
+        "title": "How Nvidia became a money-making machine worth trillions",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "44m ago",
+        "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
         "covered_by": [
-          "CBS Sports"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "UK Championship match schedule, results & BBC TV coverage",
-        "link": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "3h ago",
-        "summary": "The 2026 UK Championship starts on Saturday in York - check out the match schedule, seeds, prize money, previous winners and BBC TV coverage times.",
+        "title": "Why is Estonia closing all border crossings with Russia?",
+        "link": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "1h ago",
+        "summary": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
         "covered_by": [
-          "BBC Sport"
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ],
-    "india": [
+    "sports": [
       {
-        "title": "Last push before vote: INDIA bloc leaders to meet on November 30 on Delimitation Bills",
-        "link": "https://www.thehindu.com/news/national/last-push-before-vote-india-bloc-leaders-to-meet-on-november-30-on-delimitation-bills/article71757971.ece",
-        "source": "The Hindu",
-        "time_ago": "2h ago",
-        "summary": "Opposition leaders meet on the morning of November 30 to assess numbers, finalise strategy and mount a 'credible fight' against the Constitution (132nd Amendment) Bill, 2026",
+        "title": "Buccaneers vs. Panthers props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
+        "link": "https://www.cbssports.com/betting/news/buccaneers-panthers-player-props-monday-night-football-best-bets-same-game-parlay-picks/",
+        "source": "CBS Sports",
+        "time_ago": "10h ago",
+        "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for Carolina vs. Tampa Bay",
         "covered_by": [
-          "NDTV",
-          "The Hindu",
-          "Times of India"
+          "CBS Sports"
         ]
       },
       {
-        "title": "Some people see disputes as their 'ticket to power': PM Modi",
-        "link": "https://timesofindia.indiatimes.com/india/some-people-see-disputes-as-their-ticket-to-power-pm-modi/articleshow/136275981.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "'Wrote songs to unite', P 10",
+        "title": "Flop or fly? How did Nations Championship fare in debut year?",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "1d ago",
+        "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "BBC Sport"
         ]
       },
       {
-        "title": "'Now is the time': PM Modi urges MPs to back women's quota ahead of Parliament showdown",
-        "link": "https://timesofindia.indiatimes.com/india/no-difference-in-women-goddesses-pm-modis-big-push-ahead-of-parliament-showdown-on-delimitation/articleshow/136279610.cms",
-        "source": "Times of India",
-        "time_ago": "41m ago",
-        "summary": "",
+        "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+        "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+        "source": "CBS Sports",
+        "time_ago": "6h ago",
+        "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "CBS Sports"
         ]
       }
     ],
     "ai": [
       {
-        "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-        "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
         "source": "TechCrunch",
-        "time_ago": "4d ago",
-        "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
+        "time_ago": "13h ago",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -84,92 +82,95 @@
         ]
       },
       {
-        "title": "Jensen Huang broke Nvidia\u2019s code of conduct, and his employees may not forget it",
-        "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
         "source": "TechCrunch",
-        "time_ago": "4d ago",
-        "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+        "time_ago": "20h ago",
+        "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Google rolls out new search homepage with AI chat history and no search button",
-        "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
+        "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
+        "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
         "source": "Ars Technica",
-        "time_ago": "9d ago",
-        "summary": "Google search is making it even easier to access AI tools on the search page.",
+        "time_ago": "6d ago",
+        "summary": "Huang\u2019s allies enlisted Trump and Vance to pressure Nvidia\u2019s board into taking him back.",
         "covered_by": [
           "Ars Technica",
           "The Verge"
         ]
       }
     ],
-    "world": [
+    "india": [
       {
-        "title": "Hundreds of Myanmar nationalists protest UN court\u2019s genocide ruling",
-        "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+        "title": "Delimitation Bill: Sharad Pawar 'imprisoned' in hospital, cut off from outside developments, claims Raut",
+        "link": "https://www.thehindu.com/news/national/maharashtra/delimitation-bill-sharad-pawar-imprisoned-in-hospital-cut-off-from-outside-developments-claims-raut/article71764557.ece",
+        "source": "The Hindu",
+        "time_ago": "20m ago",
+        "summary": "Sharad Pawar has not backed his party on the delimitation issue. For the last four days, no one has been allowed to meet him. Television in his room has been disconnected so that he does not learn about developments outs",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Over 1,000 migrants rescued off Greek coast",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "8h ago",
-        "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+        "title": "Tamil Nadu CM Vijay launches health insurance scheme for the elderly",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
+        "source": "The Hindu",
+        "time_ago": "38m ago",
+        "summary": "The scheme envisages free health insurance coverage for all those aged 70 and above in Tamil Nadu, without any income limit.",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Israel to seek death penalty for Palestinian in first case under new law",
-        "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-        "source": "Al Jazeera",
+        "title": "1,626 posts reserved for people with disabilities in Keralam aided schools unfilled",
+        "link": "https://www.thehindu.com/news/national/kerala/1626-posts-reserved-for-people-with-disabilities-in-keralam-aided-schools-unfilled/article71764344.ece",
+        "source": "The Hindu",
         "time_ago": "1h ago",
-        "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+        "summary": "Highest number of such posts is in Malappuram (213), followed by Thrissur (178) and Ernakulam (172). This was revealed in a reply to IUML MLA K.K. Abid Hussain Thangal in Assembly",
         "covered_by": [
-          "Al Jazeera"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ],
     "tech": [
       {
-        "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-        "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "time_ago": "13h ago",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
       },
       {
-        "title": "Is Alice Huang a spy or not?",
-        "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-        "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
+        "title": "Apple launches its first (RED) products in three years",
+        "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "source": "Ars Technica",
+        "time_ago": "13h ago",
+        "summary": "(RED) Apple products return for World AIDS day.",
         "covered_by": [
-          "TechCrunch",
-          "The Verge"
+          "Ars Technica",
+          "TechCrunch"
         ]
       },
       {
-        "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
+        "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
         "source": "TechCrunch",
-        "time_ago": "3h ago",
-        "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+        "time_ago": "14h ago",
+        "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
         "covered_by": [
+          "Ars Technica",
           "TechCrunch"
         ]
       }
