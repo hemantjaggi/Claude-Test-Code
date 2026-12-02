@@ -1,177 +1,179 @@
 {
-  "generated_at": "2026-12-01T11:06:40.102340+00:00",
+  "generated_at": "2026-12-02T17:44:49.861488+00:00",
   "categories": {
-    "world": [
+    "india": [
       {
-        "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "20m ago",
-        "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+        "title": "'From a new role as opener to a champion captain': How CT shaped Rohit Sharma's career",
+        "link": "https://timesofindia.indiatimes.com/sports/cricket/news/from-a-new-role-as-opener-to-a-champion-captain-how-icc-champions-trophy-shaped-rohit-sharmas-career/articleshow/136385332.cms",
+        "source": "Times of India",
+        "time_ago": "19m ago",
+        "summary": "Rohit Sharma reflected on the pivotal role of the ICC Champions Trophy in shaping his cricketing journey. He recalled the transformative 2013 tournament, which solidified his position as an opener for India. Captaining t",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "How Nvidia became a money-making machine worth trillions",
-        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "44m ago",
-        "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+        "title": "Omar, Mehbooba raise concerns over Delimitation Bill, say J&K became \u2018first victim\u2019",
+        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece",
+        "source": "The Hindu",
+        "time_ago": "7m ago",
+        "summary": "The Jammu & Kashmir CM hoped the Bill would fail to pass in the Rajya Sabha",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Why is Estonia closing all border crossings with Russia?",
-        "link": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "1h ago",
-        "summary": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
+        "title": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA\u2019s son",
+        "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
+        "source": "The Hindu",
+        "time_ago": "10m ago",
+        "summary": "",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Buccaneers vs. Panthers props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
-        "link": "https://www.cbssports.com/betting/news/buccaneers-panthers-player-props-monday-night-football-best-bets-same-game-parlay-picks/",
+        "title": "Snyder's Soapbox: MLB says a salary cap is about the fans, but we can barely afford to get in the gate",
+        "link": "https://www.cbssports.com/mlb/news/snyders-soapbox-mlb-salary-cap-fans-ticket-prices/",
         "source": "CBS Sports",
-        "time_ago": "10h ago",
-        "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for Carolina vs. Tampa Bay",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Flop or fly? How did Nations Championship fare in debut year?",
-        "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "1d ago",
-        "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-        "covered_by": [
-          "BBC Sport"
-        ]
-      },
-      {
-        "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
-        "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
-        "source": "CBS Sports",
-        "time_ago": "6h ago",
-        "summary": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      }
-    ],
-    "ai": [
-      {
-        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
-        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "source": "TechCrunch",
-        "time_ago": "13h ago",
-        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-        "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-        "source": "TechCrunch",
-        "time_ago": "20h ago",
-        "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-        "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-        "source": "Ars Technica",
-        "time_ago": "6d ago",
-        "summary": "Huang\u2019s allies enlisted Trump and Vance to pressure Nvidia\u2019s board into taking him back.",
-        "covered_by": [
-          "Ars Technica",
-          "The Verge"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "Delimitation Bill: Sharad Pawar 'imprisoned' in hospital, cut off from outside developments, claims Raut",
-        "link": "https://www.thehindu.com/news/national/maharashtra/delimitation-bill-sharad-pawar-imprisoned-in-hospital-cut-off-from-outside-developments-claims-raut/article71764557.ece",
-        "source": "The Hindu",
-        "time_ago": "20m ago",
-        "summary": "Sharad Pawar has not backed his party on the delimitation issue. For the last four days, no one has been allowed to meet him. Television in his room has been disconnected so that he does not learn about developments outs",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Tamil Nadu CM Vijay launches health insurance scheme for the elderly",
-        "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-launches-health-insurance-scheme-for-the-elderly/article71764419.ece",
-        "source": "The Hindu",
-        "time_ago": "38m ago",
-        "summary": "The scheme envisages free health insurance coverage for all those aged 70 and above in Tamil Nadu, without any income limit.",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "1,626 posts reserved for people with disabilities in Keralam aided schools unfilled",
-        "link": "https://www.thehindu.com/news/national/kerala/1626-posts-reserved-for-people-with-disabilities-in-keralam-aided-schools-unfilled/article71764344.ece",
-        "source": "The Hindu",
         "time_ago": "1h ago",
-        "summary": "Highest number of such posts is in Malappuram (213), followed by Thrissur (178) and Ernakulam (172). This was revealed in a reply to IUML MLA K.K. Abid Hussain Thangal in Assembly",
+        "summary": "Baseball is an entertainment product, and that means the audience has to matter",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
+        "link": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/",
+        "source": "CBS Sports",
+        "time_ago": "48m ago",
+        "summary": "With business now shut down by the owners' lockout, let's do some final accounting",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Week 13 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+        "link": "https://www.cbssports.com/betting/news/nfl-score-predictions-best-picks-today-week-13-2026/",
+        "source": "CBS Sports",
+        "time_ago": "27m ago",
+        "summary": "SportsLine expert Eric Cohen reveals his score predictions for every remaining game on the Week 13 NFL schedule",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Pope Leo condemns \u2018racist\u2019 Israeli settler attacks on West Bank churches",
+        "link": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "5h ago",
+        "summary": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ],
     "tech": [
       {
-        "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
-        "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
         "source": "TechCrunch",
-        "time_ago": "13h ago",
-        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "time_ago": "49m ago",
+        "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
       },
       {
-        "title": "Apple launches its first (RED) products in three years",
-        "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-        "source": "Ars Technica",
-        "time_ago": "13h ago",
-        "summary": "(RED) Apple products return for World AIDS day.",
+        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "source": "TechCrunch",
+        "time_ago": "3h ago",
+        "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
         "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Nvidia is reportedly considering \u2018sweeping changes\u2019 to its board following the Jensen Huang crisis",
-        "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
         "source": "TechCrunch",
-        "time_ago": "14h ago",
-        "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+        "time_ago": "20h ago",
+        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google expands its tools for publishers as search traffic dries up",
+        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "AWS is making Anthropic Claude available on-premises for the first time",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+        "source": "TechCrunch",
+        "time_ago": "3h ago",
+        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Huang defends China chip strategy, denies national security violations",
+        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security ",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
         ]
       }
     ]
