@@ -1,151 +1,61 @@
 {
-  "generated_at": "2026-12-02T17:44:49.861488+00:00",
+  "generated_at": "2026-12-03T21:43:09.481011+00:00",
   "categories": {
-    "india": [
-      {
-        "title": "'From a new role as opener to a champion captain': How CT shaped Rohit Sharma's career",
-        "link": "https://timesofindia.indiatimes.com/sports/cricket/news/from-a-new-role-as-opener-to-a-champion-captain-how-icc-champions-trophy-shaped-rohit-sharmas-career/articleshow/136385332.cms",
-        "source": "Times of India",
-        "time_ago": "19m ago",
-        "summary": "Rohit Sharma reflected on the pivotal role of the ICC Champions Trophy in shaping his cricketing journey. He recalled the transformative 2013 tournament, which solidified his position as an opener for India. Captaining t",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Omar, Mehbooba raise concerns over Delimitation Bill, say J&K became \u2018first victim\u2019",
-        "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/omar-mehbooba-raise-concerns-over-delimitation-bill-say-jk-became-first-victim/article71770180.ece",
-        "source": "The Hindu",
-        "time_ago": "7m ago",
-        "summary": "The Jammu & Kashmir CM hoped the Bill would fail to pass in the Rajya Sabha",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA\u2019s son",
-        "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
-        "source": "The Hindu",
-        "time_ago": "10m ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Snyder's Soapbox: MLB says a salary cap is about the fans, but we can barely afford to get in the gate",
-        "link": "https://www.cbssports.com/mlb/news/snyders-soapbox-mlb-salary-cap-fans-ticket-prices/",
-        "source": "CBS Sports",
-        "time_ago": "1h ago",
-        "summary": "Baseball is an entertainment product, and that means the audience has to matter",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
-        "link": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/",
-        "source": "CBS Sports",
-        "time_ago": "48m ago",
-        "summary": "With business now shut down by the owners' lockout, let's do some final accounting",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Week 13 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-        "link": "https://www.cbssports.com/betting/news/nfl-score-predictions-best-picks-today-week-13-2026/",
-        "source": "CBS Sports",
-        "time_ago": "27m ago",
-        "summary": "SportsLine expert Eric Cohen reveals his score predictions for every remaining game on the Week 13 NFL schedule",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-        "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Pope Leo condemns \u2018racist\u2019 Israeli settler attacks on West Bank churches",
-        "link": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "5h ago",
-        "summary": "Roman Catholic church leader says Palestinians should have the right to live in peace, with dignity in their own land.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
     "tech": [
       {
-        "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
-        "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-        "source": "TechCrunch",
-        "time_ago": "49m ago",
-        "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+        "title": "Google gives Googlebook OS some much-needed attention in big December update",
+        "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+        "source": "Ars Technica",
+        "time_ago": "1h ago",
+        "summary": "Google is addressing several notable pain points in its new laptop OS.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-        "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "source": "TechCrunch",
-        "time_ago": "3h ago",
-        "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-        "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       },
       {
-        "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-        "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-        "source": "TechCrunch",
-        "time_ago": "20h ago",
-        "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "source": "Ars Technica",
+        "time_ago": "4m ago",
+        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
         "covered_by": [
-          "TechCrunch"
+          "Ars Technica",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "time_ago": "19h ago",
+        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
         ]
       }
     ],
     "ai": [
       {
-        "title": "Google expands its tools for publishers as search traffic dries up",
-        "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "source": "TechCrunch",
+        "time_ago": "19h ago",
+        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
         "source": "TechCrunch",
         "time_ago": "1d ago",
-        "summary": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+        "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -156,30 +66,121 @@
         "title": "AWS is making Anthropic Claude available on-premises for the first time",
         "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
         "source": "TechCrunch",
-        "time_ago": "3h ago",
-        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Huang defends China chip strategy, denies national security violations",
-        "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-        "source": "TechCrunch",
         "time_ago": "1d ago",
-        "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security ",
+        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
           "The Verge"
         ]
       }
+    ],
+    "india": [
+      {
+        "title": "UPPSC exam protests: Rahul Gandhi backs students, accuses BJP of attacking reservations",
+        "link": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-protests-rahul-gandhi-backs-students-accuses-bjp-of-attacking-reservations/article71773603.ece",
+        "source": "The Hindu",
+        "time_ago": "35m ago",
+        "summary": "U.P. Congress leader Ajay Rai, who was going to meet the protesting students in Prayagraj, was allegedly stopped by the police and put under house arrest",
+        "covered_by": [
+          "NDTV",
+          "The Hindu"
+        ]
+      },
+      {
+        "title": "Now, we can tell women, we've done it: PM Modi",
+        "link": "https://timesofindia.indiatimes.com/india/now-we-can-tell-women-weve-done-it-pm-modi/articleshow/136433888.cms",
+        "source": "Times of India",
+        "time_ago": "1h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "We don't manufacture mandate, horse-trading Congress culture: Amit Shah",
+        "link": "https://timesofindia.indiatimes.com/india/we-dont-manufacture-mandate-horse-trading-cong-culture-amit-shah/articleshow/136434181.cms",
+        "source": "Times of India",
+        "time_ago": "26m ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
+    "sports": [
+      {
+        "title": "Kings fire Christie after NBA-worst 2-19 start to season",
+        "link": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+        "source": "ESPN",
+        "time_ago": "5m ago",
+        "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "MLS reveals new format, five-division lineup for 2027-28 season",
+        "link": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
+        "source": "ESPN",
+        "time_ago": "5m ago",
+        "summary": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "Best moments and analysis from Tiger Woods' first round",
+        "link": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
+        "source": "ESPN",
+        "time_ago": "4m ago",
+        "summary": "Tiger Woods is back in action in the Bahamas. Here are live updates of his run at the 2026 Hero World Challenge.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "7m ago",
+        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Masked French police attack protesters outside high school",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "50m ago",
+        "summary": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "2h ago",
+        "summary": "Norway\u2019s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
     ]
   },
   "custom_topic": null,
-  "errors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "errors": []
 }
