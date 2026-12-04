@@ -1,12 +1,81 @@
 {
-  "generated_at": "2026-12-03T21:43:09.481011+00:00",
+  "generated_at": "2026-12-04T11:11:17.933421+00:00",
   "categories": {
+    "india": [
+      {
+        "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+        "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+        "source": "The Hindu",
+        "time_ago": "44m ago",
+        "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party\u2019s win the polls",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+        "link": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
+        "source": "The Hindu",
+        "time_ago": "51m ago",
+        "summary": "Ship Master Captain Avhilash Rawat urged stakeholders to review existing security protocols, strengthen emergency preparedness and adapt maritime training programmes",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Botswana-born cheetah gives birth to four cubs at Kuno; India\u2019s cheetah population rises to 66",
+        "link": "https://www.thehindu.com/news/national/botswana-born-cheetah-gives-birth-to-four-cubs-at-kuno-indias-cheetah-population-rises-to-66/article71776504.ece",
+        "source": "The Hindu",
+        "time_ago": "1h ago",
+        "summary": "Project Cheetah has emerged as a significant global conservation initiative and among the cheetah reintroduction projects across the world, India\u2019s cubs\u2019 survival rate of 69% has been the best so far, Mr. Yadav said",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
+    "sports": [
+      {
+        "title": "Barcelona will be fine in Champions League without Lamine Yamal, but young star needs more rest",
+        "link": "https://www.cbssports.com/soccer/news/barcelona-will-be-fine-in-champions-league-without-lamine-yamal-but-young-star-needs-more-rest/",
+        "source": "CBS Sports",
+        "time_ago": "13h ago",
+        "summary": "Yamal will miss at least the next four games, including Bareclona's Champions League tie with Manchester City on Tuesday",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "USWNT vs Mexico preview: Concacaf W Championship third-place match has World Cup draw implications",
+        "link": "https://www.cbssports.com/soccer/news/uswnt-vs-mexico-preview-concacaf-w-championship-third-place-match-has-world-cup-draw-implications/",
+        "source": "CBS Sports",
+        "time_ago": "14h ago",
+        "summary": "A loss to Mexico could drop the UWSNT even further down the FIFA rankings with the Women's World Cup draw just around the corner",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+        "link": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
+        "source": "CBS Sports",
+        "time_ago": "5h ago",
+        "summary": "Garrett tweaked both of his hamstrings in the Thursday night matchup",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      }
+    ],
     "tech": [
       {
         "title": "Google gives Googlebook OS some much-needed attention in big December update",
         "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
         "source": "Ars Technica",
-        "time_ago": "1h ago",
+        "time_ago": "15h ago",
         "summary": "Google is addressing several notable pain points in its new laptop OS.",
         "covered_by": [
           "Ars Technica",
@@ -15,22 +84,22 @@
         ]
       },
       {
-        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-        "source": "Ars Technica",
-        "time_ago": "4m ago",
-        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "source": "TechCrunch",
+        "time_ago": "10h ago",
+        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
         "covered_by": [
-          "Ars Technica",
+          "TechCrunch",
           "The Verge"
         ]
       },
       {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+        "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
         "source": "TechCrunch",
-        "time_ago": "19h ago",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "time_ago": "13h ago",
+        "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
@@ -42,20 +111,8 @@
         "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
         "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
         "source": "TechCrunch",
-        "time_ago": "19h ago",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-        "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-        "source": "TechCrunch",
         "time_ago": "1d ago",
-        "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -73,107 +130,48 @@
           "TechCrunch",
           "The Verge"
         ]
-      }
-    ],
-    "india": [
-      {
-        "title": "UPPSC exam protests: Rahul Gandhi backs students, accuses BJP of attacking reservations",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-protests-rahul-gandhi-backs-students-accuses-bjp-of-attacking-reservations/article71773603.ece",
-        "source": "The Hindu",
-        "time_ago": "35m ago",
-        "summary": "U.P. Congress leader Ajay Rai, who was going to meet the protesting students in Prayagraj, was allegedly stopped by the police and put under house arrest",
-        "covered_by": [
-          "NDTV",
-          "The Hindu"
-        ]
       },
       {
-        "title": "Now, we can tell women, we've done it: PM Modi",
-        "link": "https://timesofindia.indiatimes.com/india/now-we-can-tell-women-weve-done-it-pm-modi/articleshow/136433888.cms",
-        "source": "Times of India",
-        "time_ago": "1h ago",
-        "summary": "",
+        "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+        "source": "TechCrunch",
+        "time_ago": "10h ago",
+        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "We don't manufacture mandate, horse-trading Congress culture: Amit Shah",
-        "link": "https://timesofindia.indiatimes.com/india/we-dont-manufacture-mandate-horse-trading-cong-culture-amit-shah/articleshow/136434181.cms",
-        "source": "Times of India",
-        "time_ago": "26m ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Kings fire Christie after NBA-worst 2-19 start to season",
-        "link": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
-        "source": "ESPN",
-        "time_ago": "5m ago",
-        "summary": "The Kings, who have the NBA's worst record at 2-19, have fired head coach Doug Christie, with Mike Woodson assuming the role of interim head coach.",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
-        ]
-      },
-      {
-        "title": "MLS reveals new format, five-division lineup for 2027-28 season",
-        "link": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
-        "source": "ESPN",
-        "time_ago": "5m ago",
-        "summary": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar.",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
-        ]
-      },
-      {
-        "title": "Best moments and analysis from Tiger Woods' first round",
-        "link": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
-        "source": "ESPN",
-        "time_ago": "4m ago",
-        "summary": "Tiger Woods is back in action in the Bahamas. Here are live updates of his run at the 2026 Hero World Challenge.",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
+          "Ars Technica",
+          "TechCrunch"
         ]
       }
     ],
     "world": [
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "7m ago",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Masked French police attack protesters outside high school",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/masked-french-police-attack-protesters-outside-high-school?traffic_source=rss",
+        "title": "UK, France ambassadors summoned by Russia after \u2018fake\u2019 call: What we know",
+        "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "50m ago",
-        "summary": "Masked French police officers violently dispersed student protesters and their parents outside a high school.",
+        "time_ago": "46m ago",
+        "summary": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+        "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "2h ago",
-        "summary": "Norway\u2019s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+        "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
@@ -182,5 +180,7 @@
     ]
   },
   "custom_topic": null,
-  "errors": []
+  "errors": [
+    "ESPN: no element found: line 1, column 0"
+  ]
 }
