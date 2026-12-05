@@ -1,35 +1,141 @@
 {
-  "generated_at": "2026-12-04T11:11:17.933421+00:00",
+  "generated_at": "2026-12-05T03:46:05.231652+00:00",
   "categories": {
+    "world": [
+      {
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "11m ago",
+        "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+        "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled  last-minute bid to halt the execution.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "4h ago",
+        "summary": "Afghanistan\u2019s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch",
+        "time_ago": "2h ago",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "\u201cUnbelievable\u201d: Jensen Huang\u2019s biggest stumbles at the Senate hearing",
+        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "source": "Ars Technica",
+        "time_ago": "6h ago",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "covered_by": [
+          "Ars Technica",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "No, Amazon didn\u2019t lay off Goodreads\u2019 entire engineering team (just some of them)",
+        "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+        "source": "TechCrunch",
+        "time_ago": "13h ago",
+        "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "source": "TechCrunch",
+        "time_ago": "2h ago",
+        "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "source": "Ars Technica",
+        "time_ago": "1d ago",
+        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "covered_by": [
+          "Ars Technica",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "source": "TechCrunch",
+        "time_ago": "3h ago",
+        "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      }
+    ],
     "india": [
       {
-        "title": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
-        "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
-        "source": "The Hindu",
-        "time_ago": "44m ago",
-        "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party\u2019s win the polls",
+        "title": "US F-16 Jet Shot Down By Iranian Missile Near Hormuz? Trump Says \"Could Be Hit\"",
+        "link": "https://www.ndtv.com/world-news/us-f-16-jet-crashes-over-strait-of-hormuz-amid-iran-war-trump-says-dont-know-what-happened-12420051#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "59m ago",
+        "summary": "Donald Trump said the pilot was \"in great shape\" after a US Air Force F-16 fighter jet crashed near the Strait of Hormuz.",
         "covered_by": [
-          "The Hindu",
+          "NDTV",
           "Times of India"
         ]
       },
       {
-        "title": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
-        "link": "https://www.thehindu.com/news/national/no-commercial-vessels-should-be-a-battlefield-in-a-first-indian-seafarer-addresses-unsc-flags-security-threats/article71774649.ece",
-        "source": "The Hindu",
-        "time_ago": "51m ago",
-        "summary": "Ship Master Captain Avhilash Rawat urged stakeholders to review existing security protocols, strengthen emergency preparedness and adapt maritime training programmes",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Botswana-born cheetah gives birth to four cubs at Kuno; India\u2019s cheetah population rises to 66",
-        "link": "https://www.thehindu.com/news/national/botswana-born-cheetah-gives-birth-to-four-cubs-at-kuno-indias-cheetah-population-rises-to-66/article71776504.ece",
-        "source": "The Hindu",
+        "title": "Jensen Huang's \"Don't Recall\" 138 Times, \"Don't Know\" 122 Times In Testimony",
+        "link": "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huangs-dont-recall-138-times-dont-know-122-times-in-testimony-jensen-huang-alice-huang-affair-12420093#publisher=newsstand",
+        "source": "NDTV",
         "time_ago": "1h ago",
-        "summary": "Project Cheetah has emerged as a significant global conservation initiative and among the cheetah reintroduction projects across the world, India\u2019s cubs\u2019 survival rate of 69% has been the best so far, Mr. Yadav said",
+        "summary": "The committees said Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during his testimony, according to a summary of the more than 250-page transcript.",
+        "covered_by": [
+          "NDTV",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD",
+        "link": "https://www.thehindu.com/news/national/india-bloc-postpones-bhopal-rally-against-sir-to-decide-fate-of-ncp-sp-rjd/article71778686.ece",
+        "source": "The Hindu",
+        "time_ago": "2h ago",
+        "summary": "Congress leader Rahul Gandhi said the parties would need to explain their conduct with respect to the delimitation Bills",
         "covered_by": [
           "The Hindu",
           "Times of India"
@@ -38,149 +144,40 @@
     ],
     "sports": [
       {
-        "title": "Barcelona will be fine in Champions League without Lamine Yamal, but young star needs more rest",
-        "link": "https://www.cbssports.com/soccer/news/barcelona-will-be-fine-in-champions-league-without-lamine-yamal-but-young-star-needs-more-rest/",
+        "title": "Can Sark solve his Georgia problem? Will Wake get revenge on Miami?",
+        "link": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+        "source": "ESPN",
+        "time_ago": "50m ago",
+        "summary": "Conference championship weekend is here, and CFP spots and seeding are on the line. We've got the keys to every matchup.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "In Final Four rematch, No. 4 Illinois rolls to first win over UConn since 1938",
+        "link": "https://www.espn.com/mens-college-basketball/story/_/id/50688843/illinois-rolls-first-win-uconn-1938-final-four-rematch",
+        "source": "ESPN",
+        "time_ago": "23m ago",
+        "summary": "No. 4 Illinois got 19 points apiece from Andrej Stojakovic and Stefan Vaaks and earned its first win against UConn since Dec. 21, 1938.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "Indiana vs. UCLA prediction, odds, time: 2026 Big Ten Championship Game picks by proven model",
+        "link": "https://www.cbssports.com/betting/news/indiana-ucla-prediction-odds-start-time-2026-big-ten-championship-game-picks-best-bets/",
         "source": "CBS Sports",
-        "time_ago": "13h ago",
-        "summary": "Yamal will miss at least the next four games, including Bareclona's Champions League tie with Manchester City on Tuesday",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "USWNT vs Mexico preview: Concacaf W Championship third-place match has World Cup draw implications",
-        "link": "https://www.cbssports.com/soccer/news/uswnt-vs-mexico-preview-concacaf-w-championship-third-place-match-has-world-cup-draw-implications/",
-        "source": "CBS Sports",
-        "time_ago": "14h ago",
-        "summary": "A loss to Mexico could drop the UWSNT even further down the FIFA rankings with the Women's World Cup draw just around the corner",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
-        "link": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
-        "source": "CBS Sports",
-        "time_ago": "5h ago",
-        "summary": "Garrett tweaked both of his hamstrings in the Thursday night matchup",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      }
-    ],
-    "tech": [
-      {
-        "title": "Google gives Googlebook OS some much-needed attention in big December update",
-        "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-        "source": "Ars Technica",
-        "time_ago": "15h ago",
-        "summary": "Google is addressing several notable pain points in its new laptop OS.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "source": "TechCrunch",
-        "time_ago": "10h ago",
-        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
-        "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-        "source": "TechCrunch",
-        "time_ago": "13h ago",
-        "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      }
-    ],
-    "ai": [
-      {
-        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-        "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "AWS is making Anthropic Claude available on-premises for the first time",
-        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-        "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-        "source": "TechCrunch",
-        "time_ago": "10h ago",
-        "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang\u2019s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "UK, France ambassadors summoned by Russia after \u2018fake\u2019 call: What we know",
-        "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "46m ago",
-        "summary": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-        "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-        "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
         "time_ago": "1h ago",
-        "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+        "summary": "SportsLine's model has locked in its best bets for 2026 Big Ten Championship Game featuring the Indiana Hoosiers and UCLA Bruins",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "CBS Sports",
+          "ESPN"
         ]
       }
     ]
   },
   "custom_topic": null,
-  "errors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "errors": []
 }
