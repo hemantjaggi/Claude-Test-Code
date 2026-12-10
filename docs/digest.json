@@ -1,12 +1,59 @@
 {
-  "generated_at": "2026-12-09T07:00:47.352138+00:00",
+  "generated_at": "2026-12-10T10:40:47.311568+00:00",
   "categories": {
+    "sports": [
+      {
+        "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "10h ago",
+        "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "NFL banishes former fourth-round draft pick Perrion Winfrey for at least one year",
+        "link": "https://www.cbssports.com/nfl/news/nfl-banishes-former-fourth-round-draft-pick-perrion-winfrey-for-one-year/",
+        "source": "CBS Sports",
+        "time_ago": "9h ago",
+        "summary": "The suspension occurred back in October",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Malik Beasley pleads guilty on federal gambling charge for rigging games to win prop bets",
+        "link": "https://www.cbssports.com/nba/news/malik-beasley-pleads-guilty-federal-gambling-charges/",
+        "source": "CBS Sports",
+        "time_ago": "13h ago",
+        "summary": "Beasley pleaded guilty to one count of conspiracy to commit wire fraud on Wednesday",
+        "covered_by": [
+          "BBC Sport",
+          "CBS Sports"
+        ]
+      }
+    ],
     "ai": [
+      {
+        "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+        "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "source": "TechCrunch",
+        "time_ago": "16h ago",
+        "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them \u2014 a messaging app \u2014 rather than requiring them to download a separate application just to run the AI assistant.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
       {
         "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
         "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
+        "time_ago": "1d ago",
         "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
         "covered_by": [
           "Ars Technica",
@@ -15,23 +62,11 @@
         ]
       },
       {
-        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+        "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+        "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
         "source": "TechCrunch",
-        "time_ago": "11h ago",
-        "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-        "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-        "source": "Ars Technica",
-        "time_ago": "11h ago",
-        "summary": "NYT wants all Grok models trained on its articles destroyed.",
+        "time_ago": "16h ago",
+        "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -41,141 +76,104 @@
     ],
     "tech": [
       {
-        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building ",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-        "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-        "source": "Ars Technica",
-        "time_ago": "11h ago",
-        "summary": "NYT wants all Grok models trained on its articles destroyed.",
+        "time_ago": "10h ago",
+        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
       },
       {
-        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-        "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-        "source": "Ars Technica",
-        "time_ago": "13h ago",
-        "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch",
+        "time_ago": "17h ago",
+        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
-      }
-    ],
-    "india": [
-      {
-        "title": "India seeks Canada investment pledge in return for market access in trade deal, says envoy",
-        "link": "https://www.thehindu.com/news/national/india-seeks-canada-investment-pledge-in-return-for-market-access-in-trade-deal-says-envoy/article71794391.ece",
-        "source": "The Hindu",
-        "time_ago": "6m ago",
-        "summary": "A deal would mark the latest step in Prime Minister Mark Carney's push to diversify trade away from the United \u200cStates after U.S. President Donald Trump's tariffs hit key Canadian sectors and cut exports to Canada's bigg",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
       },
       {
-        "title": "Dog-walking in Delhi stadium: Supreme Court orders reinstatement of IAS officer Rinku Dhugga",
-        "link": "https://www.thehindu.com/news/cities/Delhi/dog-walking-in-delhi-stadium-supreme-court-orders-reinstatement-of-ias-officer-rinku-dhugga/article71794358.ece",
-        "source": "The Hindu",
-        "time_ago": "41m ago",
-        "summary": "\"The problem is that you don't treat them (bureaucrats) like ordinary employees. Instead of becoming government servants, they become government themselves. Unfortunately, this is how they take undue advantage,\" the CJI ",
+        "title": "Microsoft finally addresses years of complaints about Windows Search",
+        "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+        "source": "Ars Technica",
+        "time_ago": "12h ago",
+        "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Watch: BJP workers deface Cong leaders' banner in Karnataka, hurl ink, write slogans",
-        "link": "https://timesofindia.indiatimes.com/india/watch-bjp-workers-deface-congress-leaders-banner-in-karnataka-hurl-ink-write-slogans/articleshow/136580046.cms",
-        "source": "Times of India",
-        "time_ago": "1h ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "Ars Technica"
         ]
       }
     ],
     "world": [
       {
-        "title": "EU set to unveil \u2018kill switch\u2019 in case of trade war with China",
-        "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+        "title": "Russia strikes another mall in Ukraine",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+        "time_ago": "37m ago",
+        "summary": "Russia strikes another mall in Ukraine",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "AI is \u2018slipping beyond our control\u2019, top Microsoft executive warns",
-        "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+        "title": "Israeli who lost parents on October 7 holds government accountable",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "3h ago",
-        "summary": "Microsoft's second-ranking executive calls for \u2018bolder approach\u2019 to AI regulation, \u2018comprehensive\u2019 federal legislation.",
+        "time_ago": "4h ago",
+        "summary": "Gadi Eisenkot\u2019s pledge to investigate the October 7 attacks would be a relief for victims\u2019 families.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Syria lights night sky with joy two years after Assad overthrow",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "5h ago",
-        "summary": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "30m ago",
+        "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
         "covered_by": [
-          "Al Jazeera",
           "BBC"
         ]
       }
     ],
-    "sports": [
+    "india": [
       {
-        "title": "2027 FIFA Women's World Cup draw, explained: How to watch, format, more",
-        "link": "https://www.cbssports.com/soccer/news/2027-fifa-womens-world-cup-draw-explained-how-to-watch-format-more/",
-        "source": "CBS Sports",
-        "time_ago": "9h ago",
-        "summary": "Explainer: 2027 FIFA Women's World Cup draw",
+        "title": "Bihar Educator \u2018Khan Sir\u2019 injured in road accident in Bhojpur",
+        "link": "https://www.thehindu.com/news/national/bihar/khan-sir-injured-in-road-accident-in-bihars-bhojpur/article71799136.ece",
+        "source": "The Hindu",
+        "time_ago": "13m ago",
+        "summary": "Ara Sadar SDPO-2 Ranjit Kumar Singh said a police team has been dispatched to the spot to probe into the circumstances that led to the accident",
         "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
-        "link": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
-        "source": "CBS Sports",
-        "time_ago": "5h ago",
-        "summary": "Mixon has not played in the NFL since 2024 due to a degenerative foot issue",
+        "title": "DMK to hold explanatory meetings on delimitation on December 12 and 13",
+        "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-to-hold-explanatory-meetings-on-delimitation-on-december-12-and-13/article71796181.ece",
+        "source": "The Hindu",
+        "time_ago": "17m ago",
+        "summary": "Mr. Stalin stated that the meetings\u2014titled \u201cDelimitation: The 59 Won for Us by Leader Stalin\u201d\u2014will highlight the DMK\u2019s unwavering stance",
         "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Klitschko predicts victory for 'powerhouse' Joshua",
-        "link": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "12h ago",
-        "summary": "Wladimir Klitschko backs Anthony Joshua to beat Tyson Fury in the pair's much-anticipated fight in Cardiff on Friday.",
+        "title": "Canada calls India \u2018trusted partner\u2019 ahead of Modi's visit, in first foreign policy framework in over two decades",
+        "link": "https://www.thehindu.com/news/national/canada-calls-india-trusted-partner-ahead-of-modis-visit-in-first-foreign-policy-framework-in-over-two-decades/article71799134.ece",
+        "source": "The Hindu",
+        "time_ago": "31m ago",
+        "summary": "The framework added that the relationship, \"guided\" by the renewed \"Canada-India Strategic Partnership\", will see both New Delhi and Ottawa advancing the relationship across several areas",
         "covered_by": [
-          "BBC Sport"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ]
