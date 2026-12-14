@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-13T09:44:20.223520+00:00",
+  "generated_at": "2026-12-14T10:08:12.232673+00:00",
   "categories": {
-    "tech": [
+    "sports": [
       {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "source": "TechCrunch",
-        "time_ago": "16h ago",
-        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
+        "link": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "2h ago",
+        "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
         "covered_by": [
-          "TechCrunch",
-          "The Verge"
+          "BBC Sport",
+          "CBS Sports"
         ]
       },
       {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "source": "TechCrunch",
-        "time_ago": "12h ago",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "title": "Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history",
+        "link": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
+        "source": "CBS Sports",
+        "time_ago": "8h ago",
+        "summary": "Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami",
         "covered_by": [
-          "TechCrunch"
+          "BBC Sport",
+          "CBS Sports"
         ]
       },
       {
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "source": "TechCrunch",
-        "time_ago": "15h ago",
-        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+        "link": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+        "source": "CBS Sports",
+        "time_ago": "4h ago",
+        "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
         "covered_by": [
-          "TechCrunch"
+          "CBS Sports"
         ]
       }
     ],
@@ -39,7 +40,7 @@
         "title": "Jensen Huang had another bad day in Congress",
         "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
         "covered_by": [
           "Ars Technica",
@@ -50,7 +51,7 @@
         "title": "Google may have paused its work with data labeling startup Mercor",
         "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
         "source": "TechCrunch",
-        "time_ago": "12h ago",
+        "time_ago": "1d ago",
         "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
         "covered_by": [
           "Ars Technica",
@@ -61,7 +62,7 @@
         "title": "OpenAI reportedly sees major revenue slowdown",
         "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
         "source": "TechCrunch",
-        "time_ago": "16h ago",
+        "time_ago": "1d ago",
         "summary": "OpenAI reportedly missed most of its revenue targets in November.",
         "covered_by": [
           "TechCrunch",
@@ -69,35 +70,68 @@
         ]
       }
     ],
-    "world": [
+    "tech": [
       {
-        "title": "What we know about the deadly Serbia factory blast",
-        "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "3h ago",
-        "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
         "covered_by": [
-          "BBC",
-          "CNN"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Escaped tiger captured in India after eight-day search",
-        "link": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "source": "TechCrunch",
+        "time_ago": "12h ago",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "24m ago",
+        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Trump says Milwaukee mosque shooting \u2018terrible thing\u2019",
-        "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+        "title": "Serbia bolsters security at military facilities following deadly blast",
+        "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "6h ago",
-        "summary": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack.",
+        "time_ago": "1h ago",
+        "summary": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Race to find survivors as dozens feared trapped in India coal mine",
+        "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "3h ago",
+        "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
@@ -106,70 +140,37 @@
     ],
     "india": [
       {
-        "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
-        "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+        "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+        "link": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
         "source": "The Hindu",
-        "time_ago": "7h ago",
-        "summary": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational \u201cwithin four to five months\u201d",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "'India will remain indebted': PM Modi, Shah pay tribute to Parliament attack heroes",
-        "link": "https://timesofindia.indiatimes.com/india/india-will-remain-indebted-pm-modi-shah-pay-tribute-to-parliament-attack-heroes-on-25th-anniversary/articleshow/136693733.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027",
-        "link": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
-        "source": "The Hindu",
-        "time_ago": "39m ago",
-        "summary": "This is the first invite by the Modi government to a South Asian country\u2019s leader for the January 26 function",
+        "time_ago": "1h ago",
+        "summary": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
         "covered_by": [
           "NDTV",
-          "The Hindu"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
-        "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "2h ago",
-        "summary": "Diego Lopes produces a career-best performance to knock out champion Charles Oliveira in 58 seconds and win the BMF title at UFC 335 in Las Vegas.",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Manchester City and Chelsea's 3-3 draw highlights flaws in top half of Premier League table",
-        "link": "https://www.cbssports.com/soccer/news/manchester-city-and-chelseas-3-3-draw-highlights-flaws-in-top-half-of-premier-league-table/",
-        "source": "CBS Sports",
-        "time_ago": "13h ago",
-        "summary": "It was an exciting match at the Etihad, but one that exposes a hard truth about the warts in England's top flight",
+        "title": "Supreme Court agrees to hear plea challenging anticipatory bail granted to judicial officer in fatal car crash case",
+        "link": "https://www.thehindu.com/news/national/kerala/supreme-court-agrees-to-hear-plea-challenging-anticipatory-bail-granted-to-judicial-officer-in-fatal-car-crash-case/article71813348.ece",
+        "source": "The Hindu",
+        "time_ago": "36m ago",
+        "summary": "The victim\u2019s legal heirs have challenged the Keralam High Court order granting pre-arrest bail to the judge, whose 17-year-old son allegedly drove the car involved in the accident",
         "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
-        "link": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "10h ago",
-        "summary": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
+        "title": "How India achieved 100% indigenisation of the AK-203 rifle",
+        "link": "https://www.thehindu.com/news/national/how-india-achieved-100-indigenisation-of-the-ak-203-rifle-explainer/article71813183.ece",
+        "source": "The Hindu",
+        "time_ago": "4m ago",
+        "summary": "The indigenous content has increased from approximately 5% at the commencement of production to 100% in three years",
         "covered_by": [
-          "BBC Sport"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ]
