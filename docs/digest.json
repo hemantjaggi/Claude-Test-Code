@@ -1,137 +1,70 @@
 {
-  "generated_at": "2026-12-14T10:08:12.232673+00:00",
+  "generated_at": "2026-12-15T16:10:16.770367+00:00",
   "categories": {
-    "sports": [
-      {
-        "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-        "link": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "2h ago",
-        "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Scorigami: Raiders-Chargers ends with final score that's never happened before in NFL history",
-        "link": "https://www.cbssports.com/nfl/news/scorigami-raiders-chargers-final-score-nfl-history/",
-        "source": "CBS Sports",
-        "time_ago": "8h ago",
-        "summary": "Los Angeles made NFL history in its first game since firing Mike McDaniel, with a bizarre fourth-quarter sequence producing a rare scorigami",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
-        "link": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
-        "source": "CBS Sports",
-        "time_ago": "4h ago",
-        "summary": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      }
-    ],
     "ai": [
       {
-        "title": "Jensen Huang had another bad day in Congress",
-        "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+        "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      }
-    ],
-    "tech": [
-      {
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "time_ago": "20h ago",
+        "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       },
       {
-        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
         "source": "TechCrunch",
-        "time_ago": "12h ago",
-        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "time_ago": "59m ago",
+        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
         "covered_by": [
+          "Ars Technica",
           "TechCrunch"
         ]
       },
       {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "time_ago": "20h ago",
+        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
         "covered_by": [
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ]
       }
     ],
     "world": [
       {
-        "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "24m ago",
-        "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Serbia bolsters security at military facilities following deadly blast",
-        "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+        "title": "G20 summit live: Trump\u2013Xi talks among Day 2 highlights",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "1h ago",
-        "summary": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
+        "time_ago": "2h ago",
+        "summary": "Trump and Xi will meet for \u2060\u2060trade talks and a private dinner on Tuesday, their fourth meeting this year.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Race to find survivors as dozens feared trapped in India coal mine",
-        "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "3h ago",
-        "summary": "At least 40 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+        "title": "India opens rare-earth magnet facility: Why that matters",
+        "link": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "2h ago",
+        "summary": "India currently imports all of its rare-earth permanent magnets, and 90 percent come from China.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Woman and child narrowly escape oncoming train in Australia",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "45m ago",
+        "summary": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
@@ -140,37 +73,101 @@
     ],
     "india": [
       {
-        "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
-        "link": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+        "title": "Bihar Congress passes unanimous resolution to end 30-year-old alliance with RJD",
+        "link": "https://www.thehindu.com/news/national/bihar/bihar-congress-passes-unanimous-resolution-to-end-30-year-old-alliance-with-rjd/article71819009.ece",
         "source": "The Hindu",
+        "time_ago": "18m ago",
+        "summary": "Those who supported the Bill and stood with the BJP are enemies of Dalits, the backward classes, the extremely backward classes, minorities, and the poor, says Rajya Sabha MP Randeep Singh Surjewala",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "AP Chambers hails India\u2019s trade agreements with U.S. and Canada",
+        "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-chambers-hails-indias-trade-agreements-with-us-and-canada/article71819088.ece",
+        "source": "The Hindu",
+        "time_ago": "20m ago",
+        "summary": "The agreements will strengthen Andhra Pradesh\u2019s seafood exports, particularly shrimp exports to the U.S., while benefiting aquaculture farmers, food processors, exporters and MSMEs, it says",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "PM Modi mortgaged national interests for photo-op with Trump, says Congress on trade deal",
+        "link": "https://www.thehindu.com/news/national/rahul-gandhi-accuses-pm-modi-of-trading-indias-future-for-photo-op-with-us-president-trump/article71816591.ece",
+        "source": "The Hindu",
+        "time_ago": "23m ago",
+        "summary": "Rahul Gandhi accuses Prime Minister of \u201ctrading India\u2019s future\u201d and seeks answers on concessions relating to agriculture, digital regulations, energy security and purchase of $500 billion worth of American goods",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
+        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+        "source": "TechCrunch",
+        "time_ago": "2m ago",
+        "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Nvidia reportedly pauses AI chip shipments to China",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "source": "TechCrunch",
+        "time_ago": "59m ago",
+        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",
+        "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+        "source": "TechCrunch",
+        "time_ago": "15h ago",
+        "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "sports": [
+      {
+        "title": "Nuggets vs. Blazers prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 15 from proven model",
+        "link": "https://www.cbssports.com/betting/news/nuggets-vs-blazers-prediction-odds-time-2026-nba-picks-for-tuesday-dec-15-from-proven-model/",
+        "source": "CBS Sports",
+        "time_ago": "44m ago",
+        "summary": "SportsLine's model reveals its Denver Nuggets vs. Portland Trail Blazers NBA best bets on Tuesday",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
         "time_ago": "1h ago",
-        "summary": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
+        "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
         "covered_by": [
-          "NDTV",
-          "The Hindu",
-          "Times of India"
+          "BBC Sport"
         ]
       },
       {
-        "title": "Supreme Court agrees to hear plea challenging anticipatory bail granted to judicial officer in fatal car crash case",
-        "link": "https://www.thehindu.com/news/national/kerala/supreme-court-agrees-to-hear-plea-challenging-anticipatory-bail-granted-to-judicial-officer-in-fatal-car-crash-case/article71813348.ece",
-        "source": "The Hindu",
-        "time_ago": "36m ago",
-        "summary": "The victim\u2019s legal heirs have challenged the Keralam High Court order granting pre-arrest bail to the judge, whose 17-year-old son allegedly drove the car involved in the accident",
+        "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "3h ago",
+        "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "How India achieved 100% indigenisation of the AK-203 rifle",
-        "link": "https://www.thehindu.com/news/national/how-india-achieved-100-indigenisation-of-the-ak-203-rifle-explainer/article71813183.ece",
-        "source": "The Hindu",
-        "time_ago": "4m ago",
-        "summary": "The indigenous content has increased from approximately 5% at the commencement of production to 100% in three years",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "BBC Sport"
         ]
       }
     ]
