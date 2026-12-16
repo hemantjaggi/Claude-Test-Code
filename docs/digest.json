@@ -1,173 +1,174 @@
 {
-  "generated_at": "2026-12-15T16:10:16.770367+00:00",
+  "generated_at": "2026-12-16T09:56:08.966489+00:00",
   "categories": {
-    "ai": [
+    "tech": [
       {
-        "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-        "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-        "source": "TechCrunch",
-        "time_ago": "20h ago",
-        "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "source": "Ars Technica",
+        "time_ago": "15h ago",
+        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
         "covered_by": [
-          "TechCrunch",
+          "Ars Technica",
           "The Verge"
         ]
       },
       {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+        "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
+        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
         "source": "TechCrunch",
-        "time_ago": "59m ago",
-        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+        "time_ago": "17h ago",
+        "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
       },
       {
-        "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
-        "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
         "source": "TechCrunch",
-        "time_ago": "20h ago",
-        "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+        "time_ago": "6h ago",
+        "summary": "Muse app will be available only on iOS in India at launch",
         "covered_by": [
-          "TechCrunch",
+          "TechCrunch"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+        "source": "TechCrunch",
+        "time_ago": "12h ago",
+        "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+        "source": "Ars Technica",
+        "time_ago": "15h ago",
+        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+        "covered_by": [
+          "Ars Technica",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "The free Gemini Agent begins rolling out in Gemini app today",
+        "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+        "source": "Ars Technica",
+        "time_ago": "1d ago",
+        "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+        "covered_by": [
+          "Ars Technica",
           "The Verge"
         ]
       }
     ],
     "world": [
       {
-        "title": "G20 summit live: Trump\u2013Xi talks among Day 2 highlights",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
+        "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+        "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "7m ago",
+        "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "6m ago",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "AI is opening a new frontier of exploitation in the Global South",
+        "link": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "2h ago",
-        "summary": "Trump and Xi will meet for \u2060\u2060trade talks and a private dinner on Tuesday, their fourth meeting this year.",
+        "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
-        ]
-      },
-      {
-        "title": "India opens rare-earth magnet facility: Why that matters",
-        "link": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "India currently imports all of its rare-earth permanent magnets, and 90 percent come from China.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Woman and child narrowly escape oncoming train in Australia",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "45m ago",
-        "summary": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "Bihar Congress passes unanimous resolution to end 30-year-old alliance with RJD",
-        "link": "https://www.thehindu.com/news/national/bihar/bihar-congress-passes-unanimous-resolution-to-end-30-year-old-alliance-with-rjd/article71819009.ece",
-        "source": "The Hindu",
-        "time_ago": "18m ago",
-        "summary": "Those who supported the Bill and stood with the BJP are enemies of Dalits, the backward classes, the extremely backward classes, minorities, and the poor, says Rajya Sabha MP Randeep Singh Surjewala",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "AP Chambers hails India\u2019s trade agreements with U.S. and Canada",
-        "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-chambers-hails-indias-trade-agreements-with-us-and-canada/article71819088.ece",
-        "source": "The Hindu",
-        "time_ago": "20m ago",
-        "summary": "The agreements will strengthen Andhra Pradesh\u2019s seafood exports, particularly shrimp exports to the U.S., while benefiting aquaculture farmers, food processors, exporters and MSMEs, it says",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "PM Modi mortgaged national interests for photo-op with Trump, says Congress on trade deal",
-        "link": "https://www.thehindu.com/news/national/rahul-gandhi-accuses-pm-modi-of-trading-indias-future-for-photo-op-with-us-president-trump/article71816591.ece",
-        "source": "The Hindu",
-        "time_ago": "23m ago",
-        "summary": "Rahul Gandhi accuses Prime Minister of \u201ctrading India\u2019s future\u201d and seeks answers on concessions relating to agriculture, digital regulations, energy security and purchase of $500 billion worth of American goods",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "tech": [
-      {
-        "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
-        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-        "source": "TechCrunch",
-        "time_ago": "2m ago",
-        "summary": "Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-        "source": "TechCrunch",
-        "time_ago": "59m ago",
-        "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",
-        "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-        "source": "TechCrunch",
-        "time_ago": "15h ago",
-        "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
-        "covered_by": [
-          "TechCrunch"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Nuggets vs. Blazers prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 15 from proven model",
-        "link": "https://www.cbssports.com/betting/news/nuggets-vs-blazers-prediction-odds-time-2026-nba-picks-for-tuesday-dec-15-from-proven-model/",
+        "title": "How Man Utd youngsters can help first-team situation",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "2h ago",
+        "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+        "covered_by": [
+          "BBC Sport"
+        ]
+      },
+      {
+        "title": "Best horse racing betting sites: Where to bet on horse racing",
+        "link": "https://www.cbssports.com/betting/news/horse-racing/",
         "source": "CBS Sports",
-        "time_ago": "44m ago",
-        "summary": "SportsLine's model reveals its Denver Nuggets vs. Portland Trail Blazers NBA best bets on Tuesday",
+        "time_ago": "11h ago",
+        "summary": "Discover the best horse racing betting sites, plus how to bet on horse racing online, bet types, and expert tips.",
         "covered_by": [
           "CBS Sports"
         ]
       },
       {
-        "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+        "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+        "link": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "time_ago": "1h ago",
-        "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+        "time_ago": "2d ago",
+        "summary": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
         "covered_by": [
           "BBC Sport"
         ]
+      }
+    ],
+    "india": [
+      {
+        "title": "India\u2019s deadliest coal mine disasters: Major tragedies since 1936",
+        "link": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
+        "source": "The Hindu",
+        "time_ago": "48m ago",
+        "summary": "India\u2019s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 20",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
       },
       {
-        "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "3h ago",
-        "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+        "title": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 8, 2027",
+        "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
+        "source": "The Hindu",
+        "time_ago": "23m ago",
+        "summary": "Senior advocates Kapil Sibal and Siddhartha Dave, appearing for Mr. Khalid and Mr. Imam respectively, argued that the two activists had been in jail for over six years, and that charges were yet to be framed",
         "covered_by": [
-          "BBC Sport"
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Chandrashekhar Azad files defamation case against Rahul Gandhi over 'traitor' remark",
+        "link": "https://timesofindia.indiatimes.com/india/delimitation-row-chandrashekhar-azad-files-defamation-case-against-rahul-gandhi-over-traitor-remark/articleshow/136784249.cms",
+        "source": "Times of India",
+        "time_ago": "39m ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
         ]
       }
     ]
