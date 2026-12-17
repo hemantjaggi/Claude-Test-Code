@@ -1,174 +1,178 @@
 {
-  "generated_at": "2026-12-16T09:56:08.966489+00:00",
+  "generated_at": "2026-12-17T02:42:23.705623+00:00",
   "categories": {
-    "tech": [
+    "india": [
       {
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "source": "Ars Technica",
-        "time_ago": "15h ago",
-        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+        "title": "Delhi jeweller gets Rs 5 lakh relief in Rs 37.49 lakh demonetisation cash case",
+        "link": "https://timesofindia.indiatimes.com/business/india-business/a-man-who-runs-a-jewellery-story-inside-5-star-hotel-in-delhi-claimed-rs-37-49-lakh-cash-sales-in-just-240-minutes-on-demonetisation-night-but-tax-department-calls-them-suspicious-seeks-to-tax-at-higher-rate-itat-delhi-grants-only-rs-5-lakh-relief-and-treats-rs-32-49-lakh-as-unexplained-cash/articleshow/136792580.cms",
+        "source": "Times of India",
+        "time_ago": "1h ago",
+        "summary": "The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not acc",
         "covered_by": [
-          "Ars Technica",
-          "The Verge"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
-        "link": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-        "source": "TechCrunch",
-        "time_ago": "17h ago",
-        "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+        "title": "\u2018A historic turning point\u2019 in India-EU relations, says Modi as FTA is signed",
+        "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
+        "source": "The Hindu",
+        "time_ago": "1h ago",
+        "summary": "Deal will cover about two billion people and a quarter of global GDP; India joins \u20ac93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
         "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-        "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-        "source": "TechCrunch",
-        "time_ago": "6h ago",
-        "summary": "Muse app will be available only on iOS in India at launch",
+        "title": "Hackers target US DOJ in AI-powered cyberattack wave, sensitive data stolen: Report",
+        "link": "https://timesofindia.indiatimes.com/world/us/hackers-target-us-justice-department-in-ai-powered-cyberattack-wave-sensitive-data-stolen-report/articleshow/136806740.cms",
+        "source": "Times of India",
+        "time_ago": "23m ago",
+        "summary": "",
         "covered_by": [
-          "TechCrunch"
-        ]
-      }
-    ],
-    "ai": [
-      {
-        "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-        "source": "TechCrunch",
-        "time_ago": "12h ago",
-        "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "source": "Ars Technica",
-        "time_ago": "15h ago",
-        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-        "covered_by": [
-          "Ars Technica",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "The free Gemini Agent begins rolling out in Gemini app today",
-        "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-        "source": "Ars Technica",
-        "time_ago": "1d ago",
-        "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-        "covered_by": [
-          "Ars Technica",
-          "The Verge"
+          "NDTV",
+          "Times of India"
         ]
       }
     ],
     "world": [
       {
-        "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-        "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "7m ago",
-        "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
-        "time_ago": "6m ago",
-        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+        "time_ago": "1h ago",
+        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "AI is opening a new frontier of exploitation in the Global South",
-        "link": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+        "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+        "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "2h ago",
-        "summary": "Tech companies are extracting not just cheap labour but also skills and knowledge accumulated over generations.",
+        "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
+        ]
+      },
+      {
+        "title": "Young Africans hired to play video games for Chinese players",
+        "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "source": "TechCrunch",
+        "time_ago": "4h ago",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "source": "TechCrunch",
+        "time_ago": "1h ago",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "source": "TechCrunch",
+        "time_ago": "2h ago",
+        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
+        "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+        "source": "TechCrunch",
+        "time_ago": "1h ago",
+        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+        "source": "TechCrunch",
+        "time_ago": "1h ago",
+        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+        "source": "TechCrunch",
+        "time_ago": "4h ago",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
         ]
       }
     ],
     "sports": [
       {
-        "title": "How Man Utd youngsters can help first-team situation",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "2h ago",
-        "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
-        "covered_by": [
-          "BBC Sport"
-        ]
-      },
-      {
-        "title": "Best horse racing betting sites: Where to bet on horse racing",
-        "link": "https://www.cbssports.com/betting/news/horse-racing/",
+        "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
+        "link": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
         "source": "CBS Sports",
-        "time_ago": "11h ago",
-        "summary": "Discover the best horse racing betting sites, plus how to bet on horse racing online, bet types, and expert tips.",
+        "time_ago": "5h ago",
+        "summary": "These six players have given themselves a chance at earning good money this offseason",
         "covered_by": [
+          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
-        "link": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+        "title": "Why Arsenal & Man City enter play-offs without fear",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "time_ago": "2d ago",
-        "summary": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
+        "time_ago": "2h ago",
+        "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
         "covered_by": [
           "BBC Sport"
         ]
-      }
-    ],
-    "india": [
-      {
-        "title": "India\u2019s deadliest coal mine disasters: Major tragedies since 1936",
-        "link": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece",
-        "source": "The Hindu",
-        "time_ago": "48m ago",
-        "summary": "India\u2019s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 20",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
       },
       {
-        "title": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 8, 2027",
-        "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
-        "source": "The Hindu",
-        "time_ago": "23m ago",
-        "summary": "Senior advocates Kapil Sibal and Siddhartha Dave, appearing for Mr. Khalid and Mr. Imam respectively, argued that the two activists had been in jail for over six years, and that charges were yet to be framed",
+        "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
+        "link": "https://www.cbssports.com/prediction/news/lakers-vs-timberwolves-prediction-odds-nba-picks-use-the-polymarket-promo-code-cbssports-get-a-25-bonus/",
+        "source": "CBS Sports",
+        "time_ago": "1h ago",
+        "summary": "The Minnesota Timberwolves host the Los Angeles Lakers on Wednesday, and we're going over the top prices on the prediction markets at Polymarket",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Chandrashekhar Azad files defamation case against Rahul Gandhi over 'traitor' remark",
-        "link": "https://timesofindia.indiatimes.com/india/delimitation-row-chandrashekhar-azad-files-defamation-case-against-rahul-gandhi-over-traitor-remark/articleshow/136784249.cms",
-        "source": "Times of India",
-        "time_ago": "39m ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "CBS Sports"
         ]
       }
     ]
