@@ -1,176 +1,169 @@
 {
-  "generated_at": "2026-12-17T02:42:23.705623+00:00",
+  "generated_at": "2026-12-18T01:39:31.627855+00:00",
   "categories": {
+    "tech": [
+      {
+        "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+        "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+        "source": "TechCrunch",
+        "time_ago": "2h ago",
+        "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "source": "TechCrunch",
+        "time_ago": "4h ago",
+        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Google Finance lands on iPhone with a dedicated iOS app",
+        "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+        "source": "TechCrunch",
+        "time_ago": "6h ago",
+        "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "title": "Meta\u2019s Muse wants to be the voice of your app",
+        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+        "source": "TechCrunch",
+        "time_ago": "7h ago",
+        "summary": "The same model powering Muse's voice interactions is now available to developers.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "source": "TechCrunch",
+        "time_ago": "4h ago",
+        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Claude will now let you trigger tasks and write emails by voice",
+        "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+        "source": "TechCrunch",
+        "time_ago": "7h ago",
+        "summary": "Claude can also now live translate a conversation with another person",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      }
+    ],
     "india": [
       {
-        "title": "Delhi jeweller gets Rs 5 lakh relief in Rs 37.49 lakh demonetisation cash case",
-        "link": "https://timesofindia.indiatimes.com/business/india-business/a-man-who-runs-a-jewellery-story-inside-5-star-hotel-in-delhi-claimed-rs-37-49-lakh-cash-sales-in-just-240-minutes-on-demonetisation-night-but-tax-department-calls-them-suspicious-seeks-to-tax-at-higher-rate-itat-delhi-grants-only-rs-5-lakh-relief-and-treats-rs-32-49-lakh-as-unexplained-cash/articleshow/136792580.cms",
+        "title": "Supreme Court stays Karnataka high court relief to Vijay Mallya",
+        "link": "https://timesofindia.indiatimes.com/india/supreme-court-stays-karnataka-high-court-relief-to-vijay-mallya/articleshow/136833046.cms",
         "source": "Times of India",
-        "time_ago": "1h ago",
-        "summary": "The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not acc",
+        "time_ago": "4h ago",
+        "summary": "The Supreme Court paused Karnataka high court orders directing SBI-led lenders to end proceedings against Vijay Mallya and barring claims on United Breweries shares, after recoveries were deemed greater than loan claims.",
         "covered_by": [
           "The Hindu",
           "Times of India"
         ]
       },
       {
-        "title": "\u2018A historic turning point\u2019 in India-EU relations, says Modi as FTA is signed",
-        "link": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece",
-        "source": "The Hindu",
-        "time_ago": "1h ago",
-        "summary": "Deal will cover about two billion people and a quarter of global GDP; India joins \u20ac93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Hackers target US DOJ in AI-powered cyberattack wave, sensitive data stolen: Report",
-        "link": "https://timesofindia.indiatimes.com/world/us/hackers-target-us-justice-department-in-ai-powered-cyberattack-wave-sensitive-data-stolen-report/articleshow/136806740.cms",
+        "title": "Trump says he has 'nothing to hide' as US Congress overturns his Epstein files veto",
+        "link": "https://timesofindia.indiatimes.com/world/us/trump-says-he-has-nothing-to-hide-as-us-congress-overturns-his-epstein-files-veto/articleshow/136836051.cms",
         "source": "Times of India",
-        "time_ago": "23m ago",
-        "summary": "",
+        "time_ago": "1h ago",
+        "summary": "Congress overrode President Donald Trump\u2019s veto, compelling the government to disclose records related to Jeffrey Epstein. The House voted 415\u20135, and the Senate backed the override 98\u20131. The law allows victims, lawmakers",
         "covered_by": [
           "NDTV",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Woman held in Baku over Rohtak dhaba gang killings, hunt now on for gangster-BF Rathi",
+        "link": "https://timesofindia.indiatimes.com/india/woman-held-in-baku-over-rohtak-dhaba-gang-killings-hunt-now-on-for-gangster-bf-rathi/articleshow/136833042.cms",
+        "source": "Times of India",
+        "time_ago": "4h ago",
+        "summary": "Jahanvi Malik and associate Keshav Shivala were detained in Azerbaijan while attempting to reach Georgia. Malik allegedly lured rival Ritolia to Rohtak's Milan Dhaba, where a shootout killed four people. After the attack",
+        "covered_by": [
+          "The Hindu",
           "Times of India"
         ]
       }
     ],
     "world": [
       {
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN position in the Golan Heights.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-        "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+        "title": "Republicans defy Trump and override veto to release Epstein files",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+        "time_ago": "37m ago",
+        "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Young Africans hired to play video games for Chinese players",
-        "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "2h ago",
+        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+        "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
         "source": "BBC",
         "time_ago": "1h ago",
-        "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+        "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
         "covered_by": [
-          "Al Jazeera",
           "BBC"
-        ]
-      }
-    ],
-    "ai": [
-      {
-        "title": "Google launches Titanium, its first dedicated frontier cyber model",
-        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-        "source": "TechCrunch",
-        "time_ago": "4h ago",
-        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-        "source": "TechCrunch",
-        "time_ago": "1h ago",
-        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-        "source": "TechCrunch",
-        "time_ago": "2h ago",
-        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      }
-    ],
-    "tech": [
-      {
-        "title": "Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
-        "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-        "source": "TechCrunch",
-        "time_ago": "1h ago",
-        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-        "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-        "source": "TechCrunch",
-        "time_ago": "1h ago",
-        "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Google launches Titanium, its first dedicated frontier cyber model",
-        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-        "source": "TechCrunch",
-        "time_ago": "4h ago",
-        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Agent's Take: NFL players making good use of a contract year with rising performances",
-        "link": "https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/",
+        "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
+        "link": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-spread-week-15-nfl-thursday-night-football-picks/",
         "source": "CBS Sports",
-        "time_ago": "5h ago",
-        "summary": "These six players have given themselves a chance at earning good money this offseason",
+        "time_ago": "1h ago",
+        "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
         "covered_by": [
-          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Why Arsenal & Man City enter play-offs without fear",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
+        "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks via expert who's on 23-7 run",
+        "link": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-49ers-chargers-expert-picks-best-bets/",
+        "source": "CBS Sports",
         "time_ago": "2h ago",
-        "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+        "summary": "Micah Roberts reveals his picks for San Francisco 49ers vs. Los Angeles Chargers in the 2026 Week 15 'Thursday Night Football' matchup",
         "covered_by": [
-          "BBC Sport"
+          "CBS Sports"
         ]
       },
       {
-        "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
-        "link": "https://www.cbssports.com/prediction/news/lakers-vs-timberwolves-prediction-odds-nba-picks-use-the-polymarket-promo-code-cbssports-get-a-25-bonus/",
+        "title": "Week 15 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Chargers vs. 49ers",
+        "link": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-chargers-vs-49ers/",
         "source": "CBS Sports",
-        "time_ago": "1h ago",
-        "summary": "The Minnesota Timberwolves host the Los Angeles Lakers on Wednesday, and we're going over the top prices on the prediction markets at Polymarket",
+        "time_ago": "2h ago",
+        "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
         "covered_by": [
           "CBS Sports"
         ]
@@ -179,6 +172,8 @@
   },
   "custom_topic": null,
   "errors": [
+    "Ars Technica: HTTP Error 403: Forbidden",
+    "Ars Technica: HTTP Error 403: Forbidden",
     "ESPN: no element found: line 1, column 0"
   ]
 }
