@@ -1,56 +1,59 @@
 {
-  "generated_at": "2026-12-18T01:39:31.627855+00:00",
+  "generated_at": "2026-12-19T01:31:57.843751+00:00",
   "categories": {
-    "tech": [
+    "world": [
       {
-        "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-        "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-        "source": "TechCrunch",
-        "time_ago": "2h ago",
-        "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+        "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "1h ago",
+        "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
         "covered_by": [
-          "TechCrunch"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-        "source": "TechCrunch",
-        "time_ago": "4h ago",
-        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "3h ago",
+        "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
         "covered_by": [
-          "TechCrunch"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "Google Finance lands on iPhone with a dedicated iOS app",
-        "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-        "source": "TechCrunch",
-        "time_ago": "6h ago",
-        "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+        "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+        "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "48m ago",
+        "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
         "covered_by": [
-          "TechCrunch"
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ],
     "ai": [
       {
-        "title": "Meta\u2019s Muse wants to be the voice of your app",
-        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "The same model powering Muse's voice interactions is now available to developers.",
+        "time_ago": "9h ago",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "covered_by": [
-          "TechCrunch",
-          "The Verge"
+          "Ars Technica",
+          "TechCrunch"
         ]
       },
       {
-        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-        "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+        "title": "Meta\u2019s Muse wants to be the voice of your app",
+        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
         "source": "TechCrunch",
-        "time_ago": "4h ago",
-        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "time_ago": "1d ago",
+        "summary": "The same model powering Muse's voice interactions is now available to developers.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
@@ -60,120 +63,118 @@
         "title": "Claude will now let you trigger tasks and write emails by voice",
         "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "Claude can also now live translate a conversation with another person",
+        "time_ago": "1d ago",
+        "summary": "Claude can also now live translate a conversation with another person.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       }
     ],
-    "india": [
+    "tech": [
       {
-        "title": "Supreme Court stays Karnataka high court relief to Vijay Mallya",
-        "link": "https://timesofindia.indiatimes.com/india/supreme-court-stays-karnataka-high-court-relief-to-vijay-mallya/articleshow/136833046.cms",
-        "source": "Times of India",
-        "time_ago": "4h ago",
-        "summary": "The Supreme Court paused Karnataka high court orders directing SBI-led lenders to end proceedings against Vijay Mallya and barring claims on United Breweries shares, after recoveries were deemed greater than loan claims.",
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "source": "TechCrunch",
+        "time_ago": "9h ago",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Trump says he has 'nothing to hide' as US Congress overturns his Epstein files veto",
-        "link": "https://timesofindia.indiatimes.com/world/us/trump-says-he-has-nothing-to-hide-as-us-congress-overturns-his-epstein-files-veto/articleshow/136836051.cms",
-        "source": "Times of India",
-        "time_ago": "1h ago",
-        "summary": "Congress overrode President Donald Trump\u2019s veto, compelling the government to disclose records related to Jeffrey Epstein. The House voted 415\u20135, and the Senate backed the override 98\u20131. The law allows victims, lawmakers",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "source": "TechCrunch",
+        "time_ago": "3h ago",
+        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "covered_by": [
-          "NDTV",
-          "Times of India"
+          "TechCrunch"
         ]
       },
       {
-        "title": "Woman held in Baku over Rohtak dhaba gang killings, hunt now on for gangster-BF Rathi",
-        "link": "https://timesofindia.indiatimes.com/india/woman-held-in-baku-over-rohtak-dhaba-gang-killings-hunt-now-on-for-gangster-bf-rathi/articleshow/136833042.cms",
-        "source": "Times of India",
-        "time_ago": "4h ago",
-        "summary": "Jahanvi Malik and associate Keshav Shivala were detained in Azerbaijan while attempting to reach Georgia. Malik allegedly lured rival Ritolia to Rohtak's Milan Dhaba, where a shootout killed four people. After the attack",
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "source": "Ars Technica",
+        "time_ago": "3h ago",
+        "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "Republicans defy Trump and override veto to release Epstein files",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "37m ago",
-        "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "2h ago",
-        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
-        "covered_by": [
-          "BBC"
+          "Ars Technica"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-        "link": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-spread-week-15-nfl-thursday-night-football-picks/",
+        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
+        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-indiana-byu-college-football-playoff-predictions/",
+        "source": "CBS Sports",
+        "time_ago": "48m ago",
+        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
+        "link": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
+        "source": "CBS Sports",
+        "time_ago": "48m ago",
+        "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
+        "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
         "source": "CBS Sports",
         "time_ago": "1h ago",
-        "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
+        "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Friday",
         "covered_by": [
           "CBS Sports"
         ]
-      },
+      }
+    ],
+    "india": [
       {
-        "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks via expert who's on 23-7 run",
-        "link": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-49ers-chargers-expert-picks-best-bets/",
-        "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "Micah Roberts reveals his picks for San Francisco 49ers vs. Los Angeles Chargers in the 2026 Week 15 'Thursday Night Football' matchup",
+        "title": "Rahul Gandhi targets PM Modi for his shoes, BJP slams him for irrelevant comments",
+        "link": "https://timesofindia.indiatimes.com/india/rahul-gandhi-targets-pm-modi-for-his-shoes-bjp-slams-him-for-irrelevant-comments/articleshow/136863323.cms",
+        "source": "Times of India",
+        "time_ago": "4h ago",
+        "summary": "Rahul Gandhi accused Prime Minister Narendra Modi of wearing calfskin shoes during his US tour. Congress spokesperson Pawan Khera displayed photos, alleging the shoes were by Italian brand Zegna and used leather from cal",
         "covered_by": [
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Week 15 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Chargers vs. 49ers",
-        "link": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-chargers-vs-49ers/",
-        "source": "CBS Sports",
+        "title": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
+        "link": "https://www.thehindu.com/news/national/bihar/bihar-pocso-court-convicts-five-accused-in-jamui-assault-case-of-minor/article71819018.ece",
+        "source": "The Hindu",
         "time_ago": "2h ago",
-        "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+        "summary": "All five accused were found guilty under various sections of the BNS and the POCSO Act",
         "covered_by": [
-          "CBS Sports"
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Luigi Mangione Sentenced To 35 Years In Jail For Killing Health Insurance CEO",
+        "link": "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "3h ago",
+        "summary": "Mangione in August admitted to shooting UnitedHealthcare CEO Brian Thompson in New York while Thompson was there for an investor conference in 2024. He pleaded guilty in August to two counts of stalking.",
+        "covered_by": [
+          "NDTV",
+          "Times of India"
         ]
       }
     ]
   },
   "custom_topic": null,
   "errors": [
-    "Ars Technica: HTTP Error 403: Forbidden",
-    "Ars Technica: HTTP Error 403: Forbidden",
     "ESPN: no element found: line 1, column 0"
   ]
 }
