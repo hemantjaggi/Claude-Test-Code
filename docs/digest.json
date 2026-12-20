@@ -1,47 +1,59 @@
 {
-  "generated_at": "2026-12-19T01:31:57.843751+00:00",
+  "generated_at": "2026-12-20T01:19:19.112981+00:00",
   "categories": {
-    "world": [
+    "india": [
       {
-        "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "1h ago",
-        "summary": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+        "title": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
+        "link": "https://timesofindia.indiatimes.com/india/at-key-meet-ahead-of-polls-bjp-slams-congress-for-blaming-ec-for-its-defeats/articleshow/136884729.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "At the BJP\u2019s national executive meeting in Delhi, Nitin Nabin urged the government to meet future generations\u2019 hopes and called for dialogue with young people about startups, research, technology and sports. He criticize",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "NDTV",
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "3h ago",
-        "summary": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+        "title": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
+        "link": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece",
+        "source": "The Hindu",
+        "time_ago": "6h ago",
+        "summary": "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village.",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       },
       {
-        "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-        "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "48m ago",
-        "summary": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+        "title": "Bank of Maharashtra loses Rs 92.5 crore in cybersecurity attack",
+        "link": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
+        "source": "Times of India",
+        "time_ago": "58m ago",
+        "summary": "",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ],
     "ai": [
       {
+        "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "time_ago": "5h ago",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
         "title": "OpenAI adds live video chat to ChatGPT",
         "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
         "source": "TechCrunch",
-        "time_ago": "9h ago",
+        "time_ago": "1d ago",
         "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "covered_by": [
           "Ars Technica",
@@ -49,21 +61,10 @@
         ]
       },
       {
-        "title": "Meta\u2019s Muse wants to be the voice of your app",
-        "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "The same model powering Muse's voice interactions is now available to developers.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
         "title": "Claude will now let you trigger tasks and write emails by voice",
         "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "Claude can also now live translate a conversation with another person.",
         "covered_by": [
           "TechCrunch",
@@ -76,7 +77,7 @@
         "title": "OpenAI adds live video chat to ChatGPT",
         "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
         "source": "TechCrunch",
-        "time_ago": "9h ago",
+        "time_ago": "1d ago",
         "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
         "covered_by": [
           "Ars Technica",
@@ -88,7 +89,7 @@
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
         "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
         "source": "TechCrunch",
-        "time_ago": "3h ago",
+        "time_ago": "1d ago",
         "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "covered_by": [
           "TechCrunch"
@@ -98,77 +99,77 @@
         "title": "Mom sues Google, says Gemini urged teen daughter to run away",
         "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
         "source": "Ars Technica",
-        "time_ago": "3h ago",
+        "time_ago": "1d ago",
         "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
         "covered_by": [
           "Ars Technica"
         ]
       }
     ],
-    "sports": [
+    "world": [
       {
-        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Indiana vs. BYU, College Football Playoff predictions",
-        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-indiana-byu-college-football-playoff-predictions/",
-        "source": "CBS Sports",
-        "time_ago": "48m ago",
-        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Friday's top games",
+        "title": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
+        "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "7h ago",
+        "summary": "Tickets remain on sale for the film\u2019s nationwide release despite the cancellation of advance screenings.",
         "covered_by": [
-          "CBS Sports"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
-        "link": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
-        "source": "CBS Sports",
-        "time_ago": "48m ago",
-        "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+        "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
+        "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1d ago",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
         "covered_by": [
-          "CBS Sports"
+          "BBC",
+          "CNN"
         ]
       },
       {
-        "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Indiana-BYU, College Football Playoff picks",
-        "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-indiana-byu-college-football-playoff-picks/",
-        "source": "CBS Sports",
+        "title": "Why has Nigeria\u2019s national power grid crashed again?",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+        "source": "Al Jazeera",
         "time_ago": "1h ago",
-        "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA betting on Friday",
+        "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
         "covered_by": [
-          "CBS Sports"
+          "Al Jazeera"
         ]
       }
     ],
-    "india": [
+    "sports": [
       {
-        "title": "Rahul Gandhi targets PM Modi for his shoes, BJP slams him for irrelevant comments",
-        "link": "https://timesofindia.indiatimes.com/india/rahul-gandhi-targets-pm-modi-for-his-shoes-bjp-slams-him-for-irrelevant-comments/articleshow/136863323.cms",
-        "source": "Times of India",
-        "time_ago": "4h ago",
-        "summary": "Rahul Gandhi accused Prime Minister Narendra Modi of wearing calfskin shoes during his US tour. Congress spokesperson Pawan Khera displayed photos, alleging the shoes were by Italian brand Zegna and used leather from cal",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
-        "link": "https://www.thehindu.com/news/national/bihar/bihar-pocso-court-convicts-five-accused-in-jamui-assault-case-of-minor/article71819018.ece",
-        "source": "The Hindu",
+        "title": "Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions",
+        "link": "https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/",
+        "source": "CBS Sports",
         "time_ago": "2h ago",
-        "summary": "All five accused were found guilty under various sections of the BNS and the POCSO Act",
+        "summary": "The Arsenal boss reflects on his time with the Gunners as the seventh anniversary of hiring approaches",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "BBC Sport",
+          "CBS Sports"
         ]
       },
       {
-        "title": "Luigi Mangione Sentenced To 35 Years In Jail For Killing Health Insurance CEO",
-        "link": "https://www.ndtv.com/world-news/luigi-mangione-sentenced-to-35-years-in-jail-for-killing-health-insurance-ceo-12485340#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "3h ago",
-        "summary": "Mangione in August admitted to shooting UnitedHealthcare CEO Brian Thompson in New York while Thompson was there for an investor conference in 2024. He pleaded guilty in August to two counts of stalking.",
+        "title": "Spurs crying out for a goalscorer - and a penalty",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "1h ago",
+        "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
         "covered_by": [
-          "NDTV",
-          "Times of India"
+          "BBC Sport"
+        ]
+      },
+      {
+        "title": "Use DraftKings promo code to get $150 bonus bets for Bills vs. Bears, NFL on Saturday",
+        "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-nfl-saturday/",
+        "source": "CBS Sports",
+        "time_ago": "37m ago",
+        "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
+        "covered_by": [
+          "CBS Sports"
         ]
       }
     ]
