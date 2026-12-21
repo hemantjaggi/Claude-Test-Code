@@ -1,87 +1,15 @@
 {
-  "generated_at": "2026-12-20T01:19:19.112981+00:00",
+  "generated_at": "2026-12-21T01:29:59.000503+00:00",
   "categories": {
-    "india": [
-      {
-        "title": "At key meet ahead of polls, BJP slams Congress for blaming EC for its defeats",
-        "link": "https://timesofindia.indiatimes.com/india/at-key-meet-ahead-of-polls-bjp-slams-congress-for-blaming-ec-for-its-defeats/articleshow/136884729.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "At the BJP\u2019s national executive meeting in Delhi, Nitin Nabin urged the government to meet future generations\u2019 hopes and called for dialogue with young people about startups, research, technology and sports. He criticize",
-        "covered_by": [
-          "NDTV",
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-        "link": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece",
-        "source": "The Hindu",
-        "time_ago": "6h ago",
-        "summary": "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village.",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Bank of Maharashtra loses Rs 92.5 crore in cybersecurity attack",
-        "link": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-loses-rs-92-5-crore-in-cybersecurity-attack/articleshow/136884855.cms",
-        "source": "Times of India",
-        "time_ago": "58m ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "ai": [
-      {
-        "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-        "source": "TechCrunch",
-        "time_ago": "5h ago",
-        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Claude will now let you trigger tasks and write emails by voice",
-        "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-        "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "Claude can also now live translate a conversation with another person.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      }
-    ],
     "tech": [
       {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "source": "Ars Technica",
+        "time_ago": "3d ago",
+        "summary": "OpenAI canceled plans to unveil the gadget this year.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch",
           "The Verge"
         ]
       },
@@ -89,7 +17,7 @@
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
         "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "covered_by": [
           "TechCrunch"
@@ -99,83 +27,156 @@
         "title": "Mom sues Google, says Gemini urged teen daughter to run away",
         "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
         "source": "Ars Technica",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
         "covered_by": [
           "Ars Technica"
         ]
       }
     ],
+    "ai": [
+      {
+        "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "OpenAI adds live video chat to ChatGPT",
+        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "source": "TechCrunch",
+        "time_ago": "2d ago",
+        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "source": "TechCrunch",
+        "time_ago": "3d ago",
+        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      }
+    ],
+    "sports": [
+      {
+        "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
+        "link": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
+        "source": "ESPN",
+        "time_ago": "1h ago",
+        "summary": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+        "link": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+        "source": "ESPN",
+        "time_ago": "21m ago",
+        "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      },
+      {
+        "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
+        "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
+        "source": "CBS Sports",
+        "time_ago": "1m ago",
+        "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      }
+    ],
+    "india": [
+      {
+        "title": "\u2018Sonia\u2019s name may\u2019ve been put in roll without her knowledge\u2019: Priyanka Gandhi",
+        "link": "https://timesofindia.indiatimes.com/india/sonias-name-mayve-been-put-in-roll-without-her-knowledge-priyanka-gandhi/articleshow/136904503.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "Congress called Sonia Gandhi\u2019s FIR over 1980 voter enrolment conjectural, saying no records were available. Priyanka Gandhi said Sonia may have been added without her knowledge and did not vote in 1983. She cited voter-l",
+        "covered_by": [
+          "NDTV",
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Lockheed offers India C-130J production line, tech transfer",
+        "link": "https://timesofindia.indiatimes.com/defence/news/lockheed-offers-india-c-130j-production-line-tech-transfer/articleshow/136904507.cms",
+        "source": "Times of India",
+        "time_ago": "3h ago",
+        "summary": "Lockheed Martin has offered India domestic C-130J-30 production, technology transfers, and a role as an export hub. The proposal accompanies its bid for a 60-aircraft medium transport contract worth Rs 1 lakh crore. The ",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Probe possible role of your border forces in intrusions, India tells Pakistan",
+        "link": "https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "India summoned a senior Pakistani diplomat to protest repeated infiltration attempts along the international border. It urged Islamabad to investigate possible links between Pakistani border forces, cross-border incursio",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
     "world": [
       {
-        "title": "China scraps \u2018Dune\u2019 premiere amid Dalai Lama-inspired costume controversy",
-        "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+        "title": "Lebanon\u2019s PM reacts after shooting death at Hezbollah protest",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "7h ago",
-        "summary": "Tickets remain on sale for the film\u2019s nationwide release despite the cancellation of advance screenings.",
+        "time_ago": "1h ago",
+        "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
-        "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1d ago",
-        "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "7h ago",
+        "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv\u2019s Ayalon highway.",
         "covered_by": [
-          "BBC",
-          "CNN"
+          "Al Jazeera",
+          "BBC"
         ]
       },
       {
-        "title": "Why has Nigeria\u2019s national power grid crashed again?",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "1h ago",
-        "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+        "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
         "covered_by": [
-          "Al Jazeera"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions",
-        "link": "https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/",
-        "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "The Arsenal boss reflects on his time with the Gunners as the seventh anniversary of hiring approaches",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Spurs crying out for a goalscorer - and a penalty",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "1h ago",
-        "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
-        "covered_by": [
-          "BBC Sport"
-        ]
-      },
-      {
-        "title": "Use DraftKings promo code to get $150 bonus bets for Bills vs. Bears, NFL on Saturday",
-        "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-bills-bears-nfl-saturday/",
-        "source": "CBS Sports",
-        "time_ago": "37m ago",
-        "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football and NFL betting on Saturday",
-        "covered_by": [
-          "CBS Sports"
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ]
   },
   "custom_topic": null,
-  "errors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "errors": []
 }
