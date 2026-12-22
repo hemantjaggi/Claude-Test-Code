@@ -1,34 +1,66 @@
 {
-  "generated_at": "2026-12-21T01:29:59.000503+00:00",
+  "generated_at": "2026-12-22T03:27:35.103751+00:00",
   "categories": {
-    "tech": [
+    "sports": [
       {
-        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-        "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-        "source": "Ars Technica",
-        "time_ago": "3d ago",
-        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
+        "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge/",
+        "source": "CBS Sports",
+        "time_ago": "2h ago",
+        "summary": "The Villans may have lost stars like Morgan Rogers and Emiliano Martinez to the Blues, but Unai Emery's side cashed the checks on Monday",
         "covered_by": [
-          "Ars Technica",
-          "The Verge"
+          "BBC Sport",
+          "CBS Sports"
         ]
       },
       {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+        "link": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+        "source": "CBS Sports",
+        "time_ago": "2h ago",
+        "summary": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Chiefs vs. Patriots props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
+        "link": "https://www.cbssports.com/betting/news/chiefs-patriots-player-props-sgp-monday-night-football-week-15-same-game-parlay-picks-best-bets/",
+        "source": "CBS Sports",
+        "time_ago": "3h ago",
+        "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for New England vs. Kansas City",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+        "time_ago": "5h ago",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "covered_by": [
           "TechCrunch"
         ]
       },
       {
-        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-        "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "TechCrunch",
+        "time_ago": "7h ago",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
         "source": "Ars Technica",
-        "time_ago": "2d ago",
-        "summary": "Lawsuit: Chatbot called parents \u201cemotional vampires,\u201d told girl to \u201csecure your freedom.\u201d",
+        "time_ago": "5h ago",
+        "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
         "covered_by": [
           "Ars Technica"
         ]
@@ -36,11 +68,11 @@
     ],
     "ai": [
       {
-        "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "time_ago": "5h ago",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -48,135 +80,102 @@
         ]
       },
       {
-        "title": "OpenAI adds live video chat to ChatGPT",
-        "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+        "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+        "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+        "time_ago": "7h ago",
+        "summary": "Pricing will remain the same for both models.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-        "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-        "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "title": "When AI can outthink us, what still makes humans special?",
+        "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "source": "Ars Technica",
+        "time_ago": "6h ago",
+        "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "'Bronco busters': Texas trolls Boise State after College Football Playoff win",
-        "link": "https://www.espn.com/college-football/story/_/id/50833337/texas-boise-state-caption-college-football-playoff-troll",
-        "source": "ESPN",
-        "time_ago": "1h ago",
-        "summary": "The Longhorns deployed some alliteration to the visiting Broncos after a 44-18 win.",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
-        ]
-      },
-      {
-        "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-        "link": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-        "source": "ESPN",
-        "time_ago": "21m ago",
-        "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
-        ]
-      },
-      {
-        "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
-        "link": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
-        "source": "CBS Sports",
-        "time_ago": "1m ago",
-        "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
-        "covered_by": [
-          "CBS Sports",
-          "ESPN"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "\u2018Sonia\u2019s name may\u2019ve been put in roll without her knowledge\u2019: Priyanka Gandhi",
-        "link": "https://timesofindia.indiatimes.com/india/sonias-name-mayve-been-put-in-roll-without-her-knowledge-priyanka-gandhi/articleshow/136904503.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "Congress called Sonia Gandhi\u2019s FIR over 1980 voter enrolment conjectural, saying no records were available. Priyanka Gandhi said Sonia may have been added without her knowledge and did not vote in 1983. She cited voter-l",
-        "covered_by": [
-          "NDTV",
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Lockheed offers India C-130J production line, tech transfer",
-        "link": "https://timesofindia.indiatimes.com/defence/news/lockheed-offers-india-c-130j-production-line-tech-transfer/articleshow/136904507.cms",
-        "source": "Times of India",
-        "time_ago": "3h ago",
-        "summary": "Lockheed Martin has offered India domestic C-130J-30 production, technology transfers, and a role as an export hub. The proposal accompanies its bid for a 60-aircraft medium transport contract worth Rs 1 lakh crore. The ",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Probe possible role of your border forces in intrusions, India tells Pakistan",
-        "link": "https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "India summoned a senior Pakistani diplomat to protest repeated infiltration attempts along the international border. It urged Islamabad to investigate possible links between Pakistani border forces, cross-border incursio",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "The Verge"
         ]
       }
     ],
     "world": [
       {
-        "title": "Lebanon\u2019s PM reacts after shooting death at Hezbollah protest",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-        "source": "Al Jazeera",
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
         "time_ago": "1h ago",
-        "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+        "title": "Venezuela\u2019s jailed dissidents absent from Christmas celebrations",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "7h ago",
-        "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv\u2019s Ayalon highway.",
+        "time_ago": "5h ago",
+        "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+        "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "1h ago",
-        "summary": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+        "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       }
+    ],
+    "india": [
+      {
+        "title": "'Trust was broken': Ashwin lays bare the cost of being sidelined by India",
+        "link": "https://timesofindia.indiatimes.com/sports/cricket/news/trust-was-broken-ashwin-recalls-sitting-in-dark-rooms-after-being-dropped-from-indian-team/articleshow/136926948.cms",
+        "source": "Times of India",
+        "time_ago": "2h ago",
+        "summary": "His former India teammate Cheteshwar Pujara, meanwhile, said the lack of clarity from the team management about his future kept him uncertain about his international career for longer than necessary.",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "\u2018The bus just wouldn\u2019t stop\u2019: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
+        "link": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
+        "source": "The Hindu",
+        "time_ago": "31m ago",
+        "summary": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near Hamdard red light.",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Andhra woman, 63, cycles 3,000 km in 50 days to fight drug abuse",
+        "link": "https://timesofindia.indiatimes.com/life-style/people/a-63-year-old-andhra-pradesh-homemaker-set-out-with-a-bicycle-and-one-set-of-clothes-having-learnt-to-cycle-at-53-she-covered-nearly-3000-km-in-50-days-to-speak-to-one-lakh-young-people-about-drug-abuse/articleshow/136915999.cms",
+        "source": "Times of India",
+        "time_ago": "56m ago",
+        "summary": "Vijaya Lakshmi completed a 3,000-kilometre bicycle journey from Bhimavaram to Delhi in 50 days overall. She began cycling at 53, then undertaking a 50-day journey to raise awareness about substance abuse. Travelling thro",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
     ]
   },
   "custom_topic": null,
-  "errors": []
+  "errors": [
+    "ESPN: no element found: line 1, column 0"
+  ]
 }
