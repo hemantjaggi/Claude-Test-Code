@@ -1,68 +1,142 @@
 {
-  "generated_at": "2026-12-22T03:27:35.103751+00:00",
+  "generated_at": "2026-12-23T02:47:02.866456+00:00",
   "categories": {
+    "india": [
+      {
+        "title": "Trump Says \"No Immediate Plan\" On Iran After Meeting Israel's Eisenkot",
+        "link": "https://www.ndtv.com/world-news/donald-trump-meets-israel-pm-gadi-eisenkot-12501652#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "2h ago",
+        "summary": "Trump offered the comments after meeting for more than an hour of talks with Eisenkot, who earlier this month replaced longtime Israeli Prime Minister Benjamin Netanyahu.",
+        "covered_by": [
+          "NDTV",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire",
+        "link": "https://timesofindia.indiatimes.com/india/kharge-mounts-unprecedented-attack-on-rajya-sabha-chair-draws-fire/articleshow/136962859.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Watch: SpaceX Successfully Catches Starship Booster After Flight 16 Launch",
+        "link": "https://www.ndtv.com/world-news/spacex-successfully-catches-booster-after-starship-flight-16-launch-12501391#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "27m ago",
+        "summary": "SpaceX on Tuesday successfully landed a Starship upper stage at its launch site after earlier recovering the booster stage, marking a major step toward fully reusable orbital rockets.",
+        "covered_by": [
+          "NDTV",
+          "Times of India"
+        ]
+      }
+    ],
     "sports": [
       {
-        "title": "Aston Villa seem to have gotten better end of summer dealings with Chelsea after 2-0 win at Stamford Bridge",
-        "link": "https://www.cbssports.com/soccer/news/aston-villa-better-end-of-summer-dealings-chelsea-2-0-win-stamford-bridge/",
-        "source": "CBS Sports",
+        "title": "NBA approves new franchise in Las Vegas",
+        "link": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
         "time_ago": "2h ago",
-        "summary": "The Villans may have lost stars like Morgan Rogers and Emiliano Martinez to the Blues, but Unai Emery's side cashed the checks on Monday",
+        "summary": "The NBA approves a new Las Vegas based franchise after accepting a bid worth a reported $13bn from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie.",
         "covered_by": [
           "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
-        "link": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+        "title": "Six medical professionals convicted over Diego Maradona's death",
+        "link": "https://www.cbssports.com/soccer/news/six-medical-professionals-convicted-over-diego-maradona-death-trial-verdict/",
         "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+        "time_ago": "7h ago",
+        "summary": "Maradona died in Nov. 2020 aged 60, days after undergoing surgery to remove a blood clot from his brain",
         "covered_by": [
+          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Chiefs vs. Patriots props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
-        "link": "https://www.cbssports.com/betting/news/chiefs-patriots-player-props-sgp-monday-night-football-week-15-same-game-parlay-picks-best-bets/",
+        "title": "Mavericks vs. Warriors prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
+        "link": "https://www.cbssports.com/betting/news/mavericks-warriors-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-22/",
         "source": "CBS Sports",
-        "time_ago": "3h ago",
-        "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for New England vs. Kansas City",
+        "time_ago": "1h ago",
+        "summary": "SportsLine's model reveals its Dallas Mavericks vs. Golden State Warriors NBA best bets on Tuesday with Steph Curry (elbow) out",
         "covered_by": [
           "CBS Sports"
         ]
       }
     ],
-    "tech": [
+    "world": [
       {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-        "source": "TechCrunch",
-        "time_ago": "5h ago",
-        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "title": "Trump meets Israel\u2019s Eisenkot, says he has \u2018no immediate plan\u2019 on Iran",
+        "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "57m ago",
+        "summary": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
         "covered_by": [
-          "TechCrunch"
+          "Al Jazeera",
+          "BBC"
         ]
       },
+      {
+        "title": "SpaceX completes historic double-catch of orbital rocket",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "1h ago",
+        "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "2h ago",
+        "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
+    ],
+    "tech": [
       {
         "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
         "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
+        "time_ago": "1d ago",
         "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
         "covered_by": [
-          "TechCrunch"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-        "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-        "source": "Ars Technica",
-        "time_ago": "5h ago",
-        "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "covered_by": [
-          "Ars Technica"
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "source": "Ars Technica",
+        "time_ago": "4h ago",
+        "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
         ]
       }
     ],
@@ -71,7 +145,7 @@
         "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
         "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
         "source": "TechCrunch",
-        "time_ago": "5h ago",
+        "time_ago": "1d ago",
         "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
         "covered_by": [
           "Ars Technica",
@@ -83,7 +157,7 @@
         "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
         "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
+        "time_ago": "1d ago",
         "summary": "Pricing will remain the same for both models.",
         "covered_by": [
           "Ars Technica",
@@ -92,84 +166,14 @@
         ]
       },
       {
-        "title": "When AI can outthink us, what still makes humans special?",
-        "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-        "source": "Ars Technica",
-        "time_ago": "6h ago",
-        "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
         "covered_by": [
-          "Ars Technica",
+          "TechCrunch",
           "The Verge"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Venezuela\u2019s jailed dissidents absent from Christmas celebrations",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "5h ago",
-        "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-        "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "1h ago",
-        "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "'Trust was broken': Ashwin lays bare the cost of being sidelined by India",
-        "link": "https://timesofindia.indiatimes.com/sports/cricket/news/trust-was-broken-ashwin-recalls-sitting-in-dark-rooms-after-being-dropped-from-indian-team/articleshow/136926948.cms",
-        "source": "Times of India",
-        "time_ago": "2h ago",
-        "summary": "His former India teammate Cheteshwar Pujara, meanwhile, said the lack of clarity from the team management about his future kept him uncertain about his international career for longer than necessary.",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "\u2018The bus just wouldn\u2019t stop\u2019: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
-        "link": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece",
-        "source": "The Hindu",
-        "time_ago": "31m ago",
-        "summary": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near Hamdard red light.",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Andhra woman, 63, cycles 3,000 km in 50 days to fight drug abuse",
-        "link": "https://timesofindia.indiatimes.com/life-style/people/a-63-year-old-andhra-pradesh-homemaker-set-out-with-a-bicycle-and-one-set-of-clothes-having-learnt-to-cycle-at-53-she-covered-nearly-3000-km-in-50-days-to-speak-to-one-lakh-young-people-about-drug-abuse/articleshow/136915999.cms",
-        "source": "Times of India",
-        "time_ago": "56m ago",
-        "summary": "Vijaya Lakshmi completed a 3,000-kilometre bicycle journey from Bhimavaram to Delhi in 50 days overall. She began cycling at 53, then undertaking a 50-day journey to raise awareness about substance abuse. Travelling thro",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
         ]
       }
     ]
