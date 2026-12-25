@@ -1,118 +1,48 @@
 {
-  "generated_at": "2026-12-24T02:53:02.804386+00:00",
+  "generated_at": "2026-12-25T02:43:23.509025+00:00",
   "categories": {
-    "india": [
-      {
-        "title": "Amid talks of her return, a look back at Sheikh Hasina\u2019s first homecoming in 1981",
-        "link": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-        "source": "The Hindu",
-        "time_ago": "42m ago",
-        "summary": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose ",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
-        "link": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece",
-        "source": "The Hindu",
-        "time_ago": "1h ago",
-        "summary": "The Congress leader met the families of the deceased and missing workers in Asansol and urged the government to provide all promised compensation and aid",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Noida workers\u2019 protest cases: Allahabad HC grants bail to activists incarcerated for eight months",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece",
-        "source": "The Hindu",
-        "time_ago": "1h ago",
-        "summary": "Seven activists have been granted bail in their 24 pending applications. Another activist had been granted bail in all cases earlier this month. The U.P. Police has charged them all with \u2018Pakistan links\u2019 and conspiracy f",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "US and China agree to extend trade truce by six months",
-        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "2h ago",
-        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "3h ago",
-        "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
     "tech": [
       {
-        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-        "source": "Ars Technica",
-        "time_ago": "5h ago",
-        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-        "covered_by": [
-          "Ars Technica",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Tesla delivers its first Cybercab to a private customer",
-        "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
+        "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
         "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards",
+        "time_ago": "12h ago",
+        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       },
       {
-        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch",
+        "time_ago": "4h ago",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
+        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
         "source": "Ars Technica",
         "time_ago": "1d ago",
-        "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
         "covered_by": [
           "Ars Technica",
-          "TechCrunch"
+          "The Verge"
         ]
       }
     ],
     "ai": [
       {
-        "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-        "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+        "time_ago": "4h ago",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -123,7 +53,7 @@
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "8h ago",
+        "time_ago": "1d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -132,46 +62,114 @@
         ]
       },
       {
-        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "time_ago": "11h ago",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       }
     ],
+    "india": [
+      {
+        "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
+        "link": "https://timesofindia.indiatimes.com/world/us/christmas-eve-chaos-in-us-flooding-power-cuts-and-thousands-of-flight-delays/articleshow/137029658.cms",
+        "source": "Times of India",
+        "time_ago": "3h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Rajnath Singh Praises Chaudhary Charan Singh As Mentor At Awards Ceremony",
+        "link": "https://www.ndtv.com/india-news/rajnath-singh-praises-chaudhary-charan-singh-as-mentor-at-awards-ceremony-12510587#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "2h ago",
+        "summary": "Rajnath Singh also praised Charan Singh's rare blend of a farmer's sensitivity, a lawyer's analytical mind and a thinker's foresight. He likened him to Mahatma Gandhi in moral conviction and simplicity, Sardar Vallabhbha",
+        "covered_by": [
+          "NDTV",
+          "The Hindu"
+        ]
+      },
+      {
+        "title": "Congress does \u2018my way or highway\u2019 politics: PM Modi",
+        "link": "https://timesofindia.indiatimes.com/india/congress-does-my-way-or-highway-politics-pm-modi/articleshow/137027369.cms",
+        "source": "Times of India",
+        "time_ago": "5h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "A Christmas message from the International Space Station",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "2h ago",
+        "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Australian mainland set for first white Christmas in 20 years",
+        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "2h ago",
+        "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
+    ],
     "sports": [
       {
-        "title": "Woods to use career money exemption to play on 2027 Tour",
-        "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "5h ago",
-        "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+        "title": "'Thursday Night Football' prediction, odds, time: Eagles vs. Texans picks from proven expert on 31-19 roll",
+        "link": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-eagles-texans-picks-best-bets/",
+        "source": "CBS Sports",
+        "time_ago": "2h ago",
+        "summary": "Emory Hunt reveals his picks for Houston Texans vs. Philadelphia Eagles in the 2026 Christmas Eve 'Thursday Night Football' matchup",
         "covered_by": [
-          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Jake Paul vs. Cedric Doumbe odds, prediction, time: Picks for Christmas Eve fight card from proven expert",
-        "link": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-prediction-time-boxing-picks-for-2026-christmas-eve-fight-card/",
+        "title": "Use FanDuel promo code to get $150 in bonus bets on Texans vs. Eagles, NFL Christmas Eve",
+        "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/",
         "source": "CBS Sports",
-        "time_ago": "5h ago",
-        "summary": "SportsLine's Josh Nagel reveals his Jake Paul vs. Cedric Doumbe best bets for the Christmas Eve fight in Dubai on DAZN pay-per-view",
+        "time_ago": "2h ago",
+        "summary": "Sign up with the latest FanDuel promo code and wager on Thursday Night Football and more on Christmas Eve to get your bonus bets",
         "covered_by": [
-          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Fantasy football Week 16 Start 'Em & Sit 'Em: Bhayshul Tuten is the ticket to your finals matchup",
-        "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-16-start-em-sit-em-bhayshul-tuten/",
+        "title": "NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs",
+        "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-parlays-for-favorites-underdogs-includes-jaguars-chiefs/",
         "source": "CBS Sports",
-        "time_ago": "46m ago",
-        "summary": "Plus crucial streaming defenses to target and roster adjustments to make as injuries shake up lineups ahead of the playoff semifinals.",
+        "time_ago": "4h ago",
+        "summary": "SportsLine football expert Mike Tierney gives out his top Week 16 NFL parlays",
         "covered_by": [
           "CBS Sports"
         ]
