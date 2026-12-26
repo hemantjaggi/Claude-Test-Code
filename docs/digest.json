@@ -1,47 +1,12 @@
 {
-  "generated_at": "2026-12-25T02:43:23.509025+00:00",
+  "generated_at": "2026-12-26T02:32:19.662889+00:00",
   "categories": {
-    "tech": [
-      {
-        "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
-        "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-        "source": "TechCrunch",
-        "time_ago": "12h ago",
-        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "source": "TechCrunch",
-        "time_ago": "4h ago",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-        "source": "Ars Technica",
-        "time_ago": "1d ago",
-        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-        "covered_by": [
-          "Ars Technica",
-          "The Verge"
-        ]
-      }
-    ],
     "ai": [
       {
         "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
         "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "source": "TechCrunch",
-        "time_ago": "4h ago",
+        "time_ago": "1d ago",
         "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "covered_by": [
           "Ars Technica",
@@ -53,7 +18,7 @@
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -62,122 +27,158 @@
         ]
       },
       {
-        "title": "Popular to-do app Things now works with ChatGPT and Claude",
-        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
         "source": "TechCrunch",
-        "time_ago": "11h ago",
-        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "time_ago": "4d ago",
+        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
+        "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
+        ]
+      },
+      {
+        "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+        "source": "Ars Technica",
+        "time_ago": "3d ago",
+        "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "covered_by": [
+          "TechCrunch"
         ]
       }
     ],
     "india": [
       {
-        "title": "US winter storm triggers flash flood warnings, disrupts 5,000 flights on Christmas Eve",
-        "link": "https://timesofindia.indiatimes.com/world/us/christmas-eve-chaos-in-us-flooding-power-cuts-and-thousands-of-flight-delays/articleshow/137029658.cms",
+        "title": "Toronto man struggled to pay bills in India; now his app has nearly 150,000 users",
+        "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
         "source": "Times of India",
         "time_ago": "3h ago",
-        "summary": "",
+        "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a Sc",
         "covered_by": [
           "The Hindu",
           "Times of India"
         ]
       },
       {
-        "title": "Rajnath Singh Praises Chaudhary Charan Singh As Mentor At Awards Ceremony",
-        "link": "https://www.ndtv.com/india-news/rajnath-singh-praises-chaudhary-charan-singh-as-mentor-at-awards-ceremony-12510587#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "2h ago",
-        "summary": "Rajnath Singh also praised Charan Singh's rare blend of a farmer's sensitivity, a lawyer's analytical mind and a thinker's foresight. He likened him to Mahatma Gandhi in moral conviction and simplicity, Sardar Vallabhbha",
-        "covered_by": [
-          "NDTV",
-          "The Hindu"
-        ]
-      },
-      {
-        "title": "Congress does \u2018my way or highway\u2019 politics: PM Modi",
-        "link": "https://timesofindia.indiatimes.com/india/congress-does-my-way-or-highway-politics-pm-modi/articleshow/137027369.cms",
+        "title": "Centre\u2019s call on Arunachal dam only after pre-feasibility report",
+        "link": "https://timesofindia.indiatimes.com/india/centres-call-on-arunachal-dam-only-after-pre-feasibility-report/articleshow/137051199.cms",
         "source": "Times of India",
-        "time_ago": "5h ago",
+        "time_ago": "1h ago",
         "summary": "",
         "covered_by": [
           "The Hindu",
           "Times of India"
         ]
-      }
-    ],
-    "world": [
-      {
-        "title": "A Christmas message from the International Space Station",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
       },
       {
-        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Australian mainland set for first white Christmas in 20 years",
-        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
+        "title": "Congress takes organisation beyond block level in Haryana for the first time",
+        "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+        "source": "The Hindu",
         "time_ago": "2h ago",
-        "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+        "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a \u201cmandal\u201d would comprise around 10 to 15 booths, with a \u201cmandal\u201d president appointed for each such unit",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "The Hindu",
+          "Times of India"
         ]
       }
     ],
     "sports": [
       {
-        "title": "'Thursday Night Football' prediction, odds, time: Eagles vs. Texans picks from proven expert on 31-19 roll",
-        "link": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-eagles-texans-picks-best-bets/",
-        "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "Emory Hunt reveals his picks for Houston Texans vs. Philadelphia Eagles in the 2026 Christmas Eve 'Thursday Night Football' matchup",
+        "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+        "link": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+        "source": "ESPN",
+        "time_ago": "22m ago",
+        "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
         "covered_by": [
-          "CBS Sports"
+          "BBC Sport",
+          "CBS Sports",
+          "ESPN"
         ]
       },
       {
-        "title": "Use FanDuel promo code to get $150 in bonus bets on Texans vs. Eagles, NFL Christmas Eve",
-        "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-texans-vs-eagles-nfl-christmas-eve/",
-        "source": "CBS Sports",
-        "time_ago": "2h ago",
-        "summary": "Sign up with the latest FanDuel promo code and wager on Thursday Night Football and more on Christmas Eve to get your bonus bets",
+        "title": "\ud83c\udf81 Why holiday gift exchanges are a marquee event in NFL",
+        "link": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
+        "source": "ESPN",
+        "time_ago": "1h ago",
+        "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
         "covered_by": [
-          "CBS Sports"
+          "CBS Sports",
+          "ESPN"
         ]
       },
       {
-        "title": "NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs",
-        "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-week-16-parlays-for-favorites-underdogs-includes-jaguars-chiefs/",
-        "source": "CBS Sports",
+        "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
+        "link": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed",
+        "source": "ESPN",
+        "time_ago": "1h ago",
+        "summary": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
+        "covered_by": [
+          "CBS Sports",
+          "ESPN"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+        "source": "Al Jazeera",
         "time_ago": "4h ago",
-        "summary": "SportsLine football expert Mike Tierney gives out his top Week 16 NFL parlays",
+        "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
         "covered_by": [
-          "CBS Sports"
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "5h ago",
+        "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "28m ago",
+        "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ]
   },
   "custom_topic": null,
-  "errors": [
-    "ESPN: no element found: line 1, column 0"
-  ]
+  "errors": []
 }
