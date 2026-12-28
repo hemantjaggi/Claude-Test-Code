@@ -1,80 +1,12 @@
 {
-  "generated_at": "2026-12-27T01:47:55.045822+00:00",
+  "generated_at": "2026-12-28T02:17:42.886864+00:00",
   "categories": {
-    "india": [
-      {
-        "title": "Easy loans, endless debt for Odisha women",
-        "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
-        "source": "The Hindu",
-        "time_ago": "40m ago",
-        "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, hig",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
-        "link": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
-        "source": "The Hindu",
-        "time_ago": "6h ago",
-        "summary": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Bengal village erupts in protest over driver\u2019s encounter killing, mother seeks probe",
-        "link": "https://timesofindia.indiatimes.com/city/kolkata/village-erupts-in-protest-over-drivers-encounter-death/articleshow/137069286.cms",
-        "source": "Times of India",
-        "time_ago": "6h ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
-    "tech": [
-      {
-        "title": "Dutch court bans sale of Meta \u2018pervert glasses,\u2019 citing public privacy risks",
-        "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-        "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-        "source": "Ars Technica",
-        "time_ago": "3d ago",
-        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-        "covered_by": [
-          "Ars Technica"
-        ]
-      }
-    ],
     "ai": [
       {
         "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
         "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
+        "time_ago": "3d ago",
         "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
         "covered_by": [
           "Ars Technica",
@@ -86,7 +18,7 @@
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "3d ago",
+        "time_ago": "4d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -95,46 +27,78 @@
         ]
       },
       {
-        "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "source": "TechCrunch",
-        "time_ago": "5d ago",
-        "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+        "time_ago": "6h ago",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
       }
     ],
+    "tech": [
+      {
+        "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "source": "TechCrunch",
+        "time_ago": "6h ago",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "source": "TechCrunch",
+        "time_ago": "3d ago",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+        "source": "Ars Technica",
+        "time_ago": "4d ago",
+        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+        "covered_by": [
+          "Ars Technica"
+        ]
+      }
+    ],
     "world": [
       {
-        "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-        "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "2h ago",
-        "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Poland and Finland report new Russian military airspace violations",
-        "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+        "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return",
+        "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "4h ago",
-        "summary": "The latest incidents raise more concerns that Russia\u2019s war in Ukraine could spread to NATO countries",
+        "time_ago": "2h ago",
+        "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Can the US block China\u2019s access to AI chips?",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+        "title": "Third Christmas stampede in Nigeria kills 12",
+        "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "48m ago",
+        "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+        "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
         "source": "Al Jazeera",
         "time_ago": "6h ago",
-        "summary": "Trump says he will sign a bill tightening export controls.",
+        "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
@@ -143,35 +107,68 @@
     ],
     "sports": [
       {
-        "title": "Could Hull City qualify for Europe? How the Tigers became Premier League maulers",
-        "link": "https://www.cbssports.com/soccer/news/can-hull-city-qualify-for-europe-how-tigers-became-premier-league-maulers/",
-        "source": "CBS Sports",
-        "time_ago": "3h ago",
-        "summary": "After a hard-fought Boxing Day draw with Liverpool, newly promoted Hull City may have more surprising results up their sleeves",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
-        "link": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/",
-        "source": "CBS Sports",
-        "time_ago": "9h ago",
-        "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Commanders vs. Vikings, NFL Week 16",
-        "link": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-commanders-vs-vikings-nfl-week-16/",
+        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
         "source": "CBS Sports",
         "time_ago": "1h ago",
-        "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football bowls, NFL betting on Saturday",
+        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
         "covered_by": [
           "CBS Sports"
+        ]
+      },
+      {
+        "title": "How Rashford gave Man Utd something different in number nine role",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "2h ago",
+        "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+        "covered_by": [
+          "BBC Sport"
+        ]
+      },
+      {
+        "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+        "link": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+        "source": "CBS Sports",
+        "time_ago": "11m ago",
+        "summary": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      }
+    ],
+    "india": [
+      {
+        "title": "K. Jayakumar (1952-2026) \u2014 a devotee until the last breath and a lyricist of soul-stirring melodies",
+        "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+        "source": "The Hindu",
+        "time_ago": "2h ago",
+        "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board\u2019s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned ",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Sheikh Hasina Lands In Kolkata, Plans To Cross Bangladesh Border On Foot",
+        "link": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "28m ago",
+        "summary": "Awami League leaders and supporters have gathered at Akankha More in Kolkata to board transport to Petrapole, where they plan to cross into Benapole, Bangladesh, on foot.",
+        "covered_by": [
+          "NDTV",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Winter Session: BJP to take on Congress in Parliament riding wave of success",
+        "link": "https://timesofindia.indiatimes.com/india/winter-session-bjp-to-take-on-congress-in-parliament-riding-wave-of-success/articleshow/137093340.cms",
+        "source": "Times of India",
+        "time_ago": "3h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
         ]
       }
     ]
