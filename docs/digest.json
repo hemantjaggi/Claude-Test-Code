@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T02:17:42.886864+00:00",
+  "generated_at": "2026-12-29T04:21:13.333847+00:00",
   "categories": {
     "ai": [
       {
-        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "time_ago": "7h ago",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -18,7 +18,7 @@
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "4d ago",
+        "time_ago": "5d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -30,7 +30,7 @@
         "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "source": "TechCrunch",
-        "time_ago": "6h ago",
+        "time_ago": "1d ago",
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "covered_by": [
           "Ars Technica",
@@ -40,135 +40,135 @@
     ],
     "tech": [
       {
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "source": "TechCrunch",
+        "time_ago": "6h ago",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch",
+        "time_ago": "7h ago",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
         "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "source": "TechCrunch",
-        "time_ago": "6h ago",
+        "time_ago": "1d ago",
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "covered_by": [
           "TechCrunch"
-        ]
-      },
-      {
-        "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "source": "TechCrunch",
-        "time_ago": "3d ago",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-        "source": "Ars Technica",
-        "time_ago": "4d ago",
-        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-        "covered_by": [
-          "Ars Technica"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina\u2019s anticipated return",
-        "link": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "Third Christmas stampede in Nigeria kills 12",
-        "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "48m ago",
-        "summary": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      },
-      {
-        "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-        "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "6h ago",
-        "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
-        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
-        "source": "CBS Sports",
-        "time_ago": "1h ago",
-        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "How Rashford gave Man Utd something different in number nine role",
-        "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "2h ago",
-        "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-        "covered_by": [
-          "BBC Sport"
-        ]
-      },
-      {
-        "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
-        "link": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
-        "source": "CBS Sports",
-        "time_ago": "11m ago",
-        "summary": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
-        "covered_by": [
-          "CBS Sports"
         ]
       }
     ],
     "india": [
       {
-        "title": "K. Jayakumar (1952-2026) \u2014 a devotee until the last breath and a lyricist of soul-stirring melodies",
-        "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+        "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+        "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
         "source": "The Hindu",
-        "time_ago": "2h ago",
-        "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board\u2019s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned ",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      },
-      {
-        "title": "Sheikh Hasina Lands In Kolkata, Plans To Cross Bangladesh Border On Foot",
-        "link": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-return-hasina-in-kolkata-awami-league-leaders-plans-to-cross-petrapole-benapole-border-on-foot-12519485#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "28m ago",
-        "summary": "Awami League leaders and supporters have gathered at Akankha More in Kolkata to board transport to Petrapole, where they plan to cross into Benapole, Bangladesh, on foot.",
+        "time_ago": "15m ago",
+        "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
         "covered_by": [
           "NDTV",
-          "Times of India"
+          "The Hindu"
         ]
       },
       {
-        "title": "Winter Session: BJP to take on Congress in Parliament riding wave of success",
-        "link": "https://timesofindia.indiatimes.com/india/winter-session-bjp-to-take-on-congress-in-parliament-riding-wave-of-success/articleshow/137093340.cms",
+        "title": "Rajya Sabha Passes Railways Amendment Bill 2026 To Enhance Safety",
+        "link": "https://www.ndtv.com/india-news/rajya-sabha-passes-railways-amendment-bill-2026-to-enhance-safety-12523022#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "1h ago",
+        "summary": "Railways Minister Ashwini Vaishnaw allayed fears of members and asserted that farmers would not be displaced from their land and the high speed would come up only on the railway land.",
+        "covered_by": [
+          "NDTV",
+          "The Hindu"
+        ]
+      },
+      {
+        "title": "Seven Nagas killed in Manipur ambush, Kuki council urges EC to defer polls",
+        "link": "https://timesofindia.indiatimes.com/city/guwahati/seven-nagas-killed-in-manipur-ambush-kuki-council-urges-ec-to-defer-polls/articleshow/137119814.cms",
         "source": "Times of India",
-        "time_ago": "3h ago",
+        "time_ago": "5h ago",
         "summary": "",
         "covered_by": [
           "The Hindu",
           "Times of India"
+        ]
+      }
+    ],
+    "world": [
+      {
+        "title": "Experts say US strike on Cuba violates domestic and international law",
+        "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "8h ago",
+        "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC",
+          "CNN"
+        ]
+      },
+      {
+        "title": "Why has the US struck Cuba and what do we know so far?",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "time_ago": "1h ago",
+        "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Trump blames Cuba for funding Black Lives Matter protests",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "4h ago",
+        "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+        "covered_by": [
+          "Al Jazeera"
+        ]
+      }
+    ],
+    "sports": [
+      {
+        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+        "source": "CBS Sports",
+        "time_ago": "3h ago",
+        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Man Utd transfer stance could open door to Amad exit",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "10h ago",
+        "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+        "covered_by": [
+          "BBC Sport"
+        ]
+      },
+      {
+        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "16h ago",
+        "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+        "covered_by": [
+          "BBC Sport"
         ]
       }
     ]
