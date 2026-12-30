@@ -1,24 +1,80 @@
 {
-  "generated_at": "2026-12-29T04:21:13.333847+00:00",
+  "generated_at": "2026-12-30T02:55:39.417346+00:00",
   "categories": {
-    "ai": [
+    "india": [
       {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "title": "Trump Says He Wants \"A Free Cuba\"",
+        "link": "https://www.ndtv.com/world-news/donald-trump-says-he-wants-a-free-cuba-12528515#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "39m ago",
+        "summary": "Donald Trump hinted that a similar change at the top could be in store for communist Cuba, saying, \"I think it'll play out fairly quickly.\"",
         "covered_by": [
-          "Ars Technica",
+          "NDTV",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Why has urban India declared a war on illegal hoardings? | Explained",
+        "link": "https://www.thehindu.com/news/national/why-has-urban-india-declared-a-war-on-illegal-hoardings-explained/article71869355.ece",
+        "source": "The Hindu",
+        "time_ago": "57m ago",
+        "summary": "With an increasing number of accidents caused by illegal hoardings, urban India is trying newer methods to tackle the issue",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Delhi government on \u2018cloud mine\u2019 over Monday\u2019s rain, experts disagree",
+        "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-on-cloud-mine-over-mondays-rain-experts-disagree/articleshow/137155538.cms",
+        "source": "Times of India",
+        "time_ago": "1h ago",
+        "summary": "Delhi officials credited cloud seeding with bringing rain, but experts pointed to a western disturbance as the cause. The IMD had forecast rainfall, while CREA reported that pollution fell as winds strengthened across th",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      }
+    ],
+    "tech": [
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "time_ago": "2h ago",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "covered_by": [
           "TechCrunch",
           "The Verge"
         ]
       },
       {
+        "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+        "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+        "source": "TechCrunch",
+        "time_ago": "7h ago",
+        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch",
+        "time_ago": "10h ago",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "covered_by": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "ai": [
+      {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "5d ago",
+        "time_ago": "6d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -27,10 +83,21 @@
         ]
       },
       {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch"
+        ]
+      },
+      {
         "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
         "covered_by": [
           "Ars Technica",
@@ -38,137 +105,71 @@
         ]
       }
     ],
-    "tech": [
-      {
-        "title": "Megaspeed now faces criminal charges in Singapore",
-        "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-        "source": "TechCrunch",
-        "time_ago": "6h ago",
-        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "source": "TechCrunch",
-        "time_ago": "1d ago",
-        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-        "covered_by": [
-          "TechCrunch"
-        ]
-      }
-    ],
-    "india": [
-      {
-        "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
-        "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-        "source": "The Hindu",
-        "time_ago": "15m ago",
-        "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
-        "covered_by": [
-          "NDTV",
-          "The Hindu"
-        ]
-      },
-      {
-        "title": "Rajya Sabha Passes Railways Amendment Bill 2026 To Enhance Safety",
-        "link": "https://www.ndtv.com/india-news/rajya-sabha-passes-railways-amendment-bill-2026-to-enhance-safety-12523022#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "1h ago",
-        "summary": "Railways Minister Ashwini Vaishnaw allayed fears of members and asserted that farmers would not be displaced from their land and the high speed would come up only on the railway land.",
-        "covered_by": [
-          "NDTV",
-          "The Hindu"
-        ]
-      },
-      {
-        "title": "Seven Nagas killed in Manipur ambush, Kuki council urges EC to defer polls",
-        "link": "https://timesofindia.indiatimes.com/city/guwahati/seven-nagas-killed-in-manipur-ambush-kuki-council-urges-ec-to-defer-polls/articleshow/137119814.cms",
-        "source": "Times of India",
-        "time_ago": "5h ago",
-        "summary": "",
-        "covered_by": [
-          "The Hindu",
-          "Times of India"
-        ]
-      }
-    ],
     "world": [
       {
-        "title": "Experts say US strike on Cuba violates domestic and international law",
-        "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+        "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+        "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "8h ago",
-        "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC",
-          "CNN"
-        ]
-      },
-      {
-        "title": "Why has the US struck Cuba and what do we know so far?",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC",
-        "time_ago": "1h ago",
-        "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+        "time_ago": "35m ago",
+        "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
         "covered_by": [
           "Al Jazeera",
           "BBC"
         ]
       },
       {
-        "title": "Trump blames Cuba for funding Black Lives Matter protests",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+        "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
         "source": "Al Jazeera",
-        "time_ago": "4h ago",
-        "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+        "time_ago": "5h ago",
+        "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
         "covered_by": [
-          "Al Jazeera"
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "MSF suspends South Sudan clinics after staff attacks",
+        "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "6h ago",
+        "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
-        "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
+        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/",
         "source": "CBS Sports",
-        "time_ago": "3h ago",
-        "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+        "time_ago": "4h ago",
+        "summary": "The Seagulls looked like title challengers for a half against Spurs and may regret not taking all three points",
         "covered_by": [
+          "BBC Sport",
           "CBS Sports"
         ]
       },
       {
-        "title": "Man Utd transfer stance could open door to Amad exit",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+        "title": "Arsenal must use 'special talent' Dowman - Arteta",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
         "source": "BBC Sport",
-        "time_ago": "10h ago",
-        "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+        "time_ago": "4h ago",
+        "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
         "covered_by": [
           "BBC Sport"
         ]
       },
       {
-        "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "16h ago",
-        "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+        "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+        "link": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+        "source": "CBS Sports",
+        "time_ago": "1h ago",
+        "summary": "The Aztecs and Bruins face off on the hardwood in a key non-conference matchup on Tuesday",
         "covered_by": [
-          "BBC Sport"
+          "CBS Sports"
         ]
       }
     ]
