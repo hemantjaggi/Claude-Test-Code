@@ -1,80 +1,124 @@
 {
-  "generated_at": "2026-12-30T02:55:39.417346+00:00",
+  "generated_at": "2026-12-31T02:57:19.359731+00:00",
   "categories": {
     "india": [
       {
-        "title": "Trump Says He Wants \"A Free Cuba\"",
-        "link": "https://www.ndtv.com/world-news/donald-trump-says-he-wants-a-free-cuba-12528515#publisher=newsstand",
+        "title": "Uttar Pradesh polls 2027: SP offers Congress fewer than 50 seats",
+        "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-seat-sharing/article71871707.ece",
+        "source": "The Hindu",
+        "time_ago": "1h ago",
+        "summary": "Terming the offer \u2018insulting\u2019, Congress says it will wait for another round of discussions before taking a final call on the alliance",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Govt scheduled mantri\u2019s reply in middle of night and hid its failures: Congress",
+        "link": "https://timesofindia.indiatimes.com/india/govt-scheduled-mantris-reply-in-middle-of-night-and-hid-its-failures-congress/articleshow/137184447.cms",
+        "source": "Times of India",
+        "time_ago": "4h ago",
+        "summary": "",
+        "covered_by": [
+          "The Hindu",
+          "Times of India"
+        ]
+      },
+      {
+        "title": "Opinion: Opinion | 2026: The Year India Delivered",
+        "link": "https://www.ndtv.com/opinion/2026-the-year-india-delivered-12532909#publisher=newsstand",
         "source": "NDTV",
-        "time_ago": "39m ago",
-        "summary": "Donald Trump hinted that a similar change at the top could be in store for communist Cuba, saying, \"I think it'll play out fairly quickly.\"",
+        "time_ago": "40m ago",
+        "summary": "Nations are built on promises. Great nations are built on promises kept, and India has delivered on its long pending promises in 2026.",
         "covered_by": [
           "NDTV",
           "Times of India"
         ]
-      },
+      }
+    ],
+    "sports": [
       {
-        "title": "Why has urban India declared a war on illegal hoardings? | Explained",
-        "link": "https://www.thehindu.com/news/national/why-has-urban-india-declared-a-war-on-illegal-hoardings-explained/article71869355.ece",
-        "source": "The Hindu",
-        "time_ago": "57m ago",
-        "summary": "With an increasing number of accidents caused by illegal hoardings, urban India is trying newer methods to tackle the issue",
+        "title": "Miami vs. Utah odds, College Football Playoff picks, prediction, time: 2026 Fiesta Bowl preview, best bets",
+        "link": "https://www.cbssports.com/betting/news/miami-vs-utah-odds-college-football-playoff-picks-prediction-time-2026-fiesta-bowl-preview-best-bets/",
+        "source": "CBS Sports",
+        "time_ago": "3h ago",
+        "summary": "See the latest Miami vs. Utah odds, college football picks and SportsLine predictions for Wednesday's College Football Playoff matchup in the Fiesta Bowl",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "CBS Sports"
         ]
       },
       {
-        "title": "Delhi government on \u2018cloud mine\u2019 over Monday\u2019s rain, experts disagree",
-        "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-on-cloud-mine-over-mondays-rain-experts-disagree/articleshow/137155538.cms",
-        "source": "Times of India",
-        "time_ago": "1h ago",
-        "summary": "Delhi officials credited cloud seeding with bringing rain, but experts pointed to a western disturbance as the cause. The IMD had forecast rainfall, while CREA reported that pollution fell as winds strengthened across th",
+        "title": "Use FanDuel promo code to get $150 bonus bets for Miami vs. Utah in College Football Playoff",
+        "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-miami-utah-college-football-playoff/",
+        "source": "CBS Sports",
+        "time_ago": "3h ago",
+        "summary": "Sign up to wager on the College Football Playoff and more with the latest FanDuel promo code to get your bonus bets",
         "covered_by": [
-          "The Hindu",
-          "Times of India"
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Who has made Troy's Premier League team of the week?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "2h ago",
+        "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+        "covered_by": [
+          "BBC Sport"
         ]
       }
     ],
-    "tech": [
+    "world": [
       {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "source": "TechCrunch",
+        "title": "UN calls for \u2018urgent action\u2019 over Cuba opposition leader\u2019s detention",
+        "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "1h ago",
+        "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+        "source": "Al Jazeera",
         "time_ago": "2h ago",
-        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
         "covered_by": [
-          "TechCrunch",
-          "The Verge"
+          "Al Jazeera"
         ]
       },
       {
-        "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
-        "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-        "source": "TechCrunch",
-        "time_ago": "7h ago",
-        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it",
+        "title": "Why does Gadarif matter in Sudan\u2019s war?",
+        "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "2h ago",
+        "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
         "covered_by": [
-          "TechCrunch"
-        ]
-      },
-      {
-        "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
-        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "source": "TechCrunch",
-        "time_ago": "10h ago",
-        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-        "covered_by": [
-          "TechCrunch"
+          "Al Jazeera"
         ]
       }
     ],
     "ai": [
       {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "source": "TechCrunch",
+        "time_ago": "11h ago",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+        "covered_by": [
+          "Ars Technica",
+          "TechCrunch",
+          "The Verge"
+        ]
+      },
+      {
         "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "source": "TechCrunch",
-        "time_ago": "6d ago",
+        "time_ago": "7d ago",
         "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
@@ -86,90 +130,46 @@
         "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
         ]
-      },
+      }
+    ],
+    "tech": [
       {
-        "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
-        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
-        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "time_ago": "11h ago",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
         "covered_by": [
-          "Ars Technica",
-          "TechCrunch"
-        ]
-      }
-    ],
-    "world": [
-      {
-        "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-        "link": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "35m ago",
-        "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "5h ago",
-        "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
+          "TechCrunch",
+          "The Verge"
         ]
       },
       {
-        "title": "MSF suspends South Sudan clinics after staff attacks",
-        "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "6h ago",
-        "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+        "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "source": "TechCrunch",
+        "time_ago": "1d ago",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
         "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
-      }
-    ],
-    "sports": [
-      {
-        "title": "Brighton miss chance to establish place in Premier League title race with draw at Tottenham",
-        "link": "https://www.cbssports.com/soccer/news/brighton-miss-chance-premier-league-title-race-draw-at-tottenham/",
-        "source": "CBS Sports",
-        "time_ago": "4h ago",
-        "summary": "The Seagulls looked like title challengers for a half against Spurs and may regret not taking all three points",
-        "covered_by": [
-          "BBC Sport",
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Arsenal must use 'special talent' Dowman - Arteta",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
-        "time_ago": "4h ago",
-        "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-        "covered_by": [
-          "BBC Sport"
-        ]
-      },
-      {
-        "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-        "link": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-        "source": "CBS Sports",
-        "time_ago": "1h ago",
-        "summary": "The Aztecs and Bruins face off on the hardwood in a key non-conference matchup on Tuesday",
-        "covered_by": [
-          "CBS Sports"
+          "TechCrunch",
+          "The Verge"
         ]
       }
     ]
