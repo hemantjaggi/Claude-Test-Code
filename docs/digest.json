@@ -1,23 +1,59 @@
 {
-  "generated_at": "2026-12-31T02:57:19.359731+00:00",
+  "generated_at": "2027-01-01T03:03:01.377257+00:00",
   "categories": {
+    "world": [
+      {
+        "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+        "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "44m ago",
+        "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
+        "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "3h ago",
+        "summary": "Trump says \u2018nothing imminent\u2019 on Iran, accusing Tehran of \u2018misbehaving\u2019 as US officials weigh their next steps.",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      },
+      {
+        "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+        "source": "Al Jazeera",
+        "time_ago": "5h ago",
+        "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+        "covered_by": [
+          "Al Jazeera",
+          "BBC"
+        ]
+      }
+    ],
     "india": [
       {
-        "title": "Uttar Pradesh polls 2027: SP offers Congress fewer than 50 seats",
-        "link": "https://www.thehindu.com/news/national/uttar-pradesh/uttar-pradesh-assembly-elections-2027-samajwadi-party-congress-seat-sharing/article71871707.ece",
-        "source": "The Hindu",
-        "time_ago": "1h ago",
-        "summary": "Terming the offer \u2018insulting\u2019, Congress says it will wait for another round of discussions before taking a final call on the alliance",
+        "title": "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+        "link": "https://www.ndtv.com/india-news/2-indian-sailors-missing-after-oil-tanker-attacked-in-strait-of-hormuz-12536339#publisher=newsstand",
+        "source": "NDTV",
+        "time_ago": "23m ago",
+        "summary": "The consulate said search-and-rescue operations were underway and it was in contact with the authorities concerned and the ship management company to provide all possible assistance.",
         "covered_by": [
+          "NDTV",
           "The Hindu",
           "Times of India"
         ]
       },
       {
-        "title": "Govt scheduled mantri\u2019s reply in middle of night and hid its failures: Congress",
-        "link": "https://timesofindia.indiatimes.com/india/govt-scheduled-mantris-reply-in-middle-of-night-and-hid-its-failures-congress/articleshow/137184447.cms",
+        "title": "UP polls: With SP offering just 45 seats, talks may see Rahul Gandhi stepping in",
+        "link": "https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms",
         "source": "Times of India",
-        "time_ago": "4h ago",
+        "time_ago": "3h ago",
         "summary": "",
         "covered_by": [
           "The Hindu",
@@ -25,79 +61,46 @@
         ]
       },
       {
-        "title": "Opinion: Opinion | 2026: The Year India Delivered",
-        "link": "https://www.ndtv.com/opinion/2026-the-year-india-delivered-12532909#publisher=newsstand",
-        "source": "NDTV",
-        "time_ago": "40m ago",
-        "summary": "Nations are built on promises. Great nations are built on promises kept, and India has delivered on its long pending promises in 2026.",
+        "title": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
+        "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
+        "source": "The Hindu",
+        "time_ago": "1h ago",
+        "summary": "For families that do not use self-enumeration, enumerators will collect information during visits at homes, Dr. Nirupama Dange, Director of Census Operations for Maharashtra, said",
         "covered_by": [
-          "NDTV",
+          "The Hindu",
           "Times of India"
         ]
       }
     ],
     "sports": [
       {
-        "title": "Miami vs. Utah odds, College Football Playoff picks, prediction, time: 2026 Fiesta Bowl preview, best bets",
-        "link": "https://www.cbssports.com/betting/news/miami-vs-utah-odds-college-football-playoff-picks-prediction-time-2026-fiesta-bowl-preview-best-bets/",
+        "title": "Use FanDuel promo code to get $150 bonus bets for Ravens vs. Bengals, Thursday Night Football, NFL Week 17",
+        "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-ravens-vs-bengals-thursday-night-football-nfl-week-17/",
         "source": "CBS Sports",
-        "time_ago": "3h ago",
-        "summary": "See the latest Miami vs. Utah odds, college football picks and SportsLine predictions for Wednesday's College Football Playoff matchup in the Fiesta Bowl",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Use FanDuel promo code to get $150 bonus bets for Miami vs. Utah in College Football Playoff",
-        "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-miami-utah-college-football-playoff/",
-        "source": "CBS Sports",
-        "time_ago": "3h ago",
-        "summary": "Sign up to wager on the College Football Playoff and more with the latest FanDuel promo code to get your bonus bets",
-        "covered_by": [
-          "CBS Sports"
-        ]
-      },
-      {
-        "title": "Who has made Troy's Premier League team of the week?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Sport",
         "time_ago": "2h ago",
-        "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+        "summary": "Sign up to wager on Thursday Night Football and more with the latest FanDuel promo code to get your bonus bets",
+        "covered_by": [
+          "CBS Sports"
+        ]
+      },
+      {
+        "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+        "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Sport",
+        "time_ago": "18h ago",
+        "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
         "covered_by": [
           "BBC Sport"
         ]
-      }
-    ],
-    "world": [
-      {
-        "title": "UN calls for \u2018urgent action\u2019 over Cuba opposition leader\u2019s detention",
-        "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "1h ago",
-        "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-        "covered_by": [
-          "Al Jazeera",
-          "BBC"
-        ]
       },
       {
-        "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+        "title": "Fantasy football Week 17 PPR Cheat Sheet: The best way to set your lineups for your Championship game",
+        "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-17-ppr-cheat-sheet-the-best-way-to-set-your-lineups-for-your-championship-game/",
+        "source": "CBS Sports",
+        "time_ago": "4h ago",
+        "summary": "Dave Richard breaks down every viable starter with a 1-to-10 confidence scale to help you make crucial lineup decisions with a championship berth on the line",
         "covered_by": [
-          "Al Jazeera"
-        ]
-      },
-      {
-        "title": "Why does Gadarif matter in Sudan\u2019s war?",
-        "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-        "source": "Al Jazeera",
-        "time_ago": "2h ago",
-        "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-        "covered_by": [
-          "Al Jazeera"
+          "CBS Sports"
         ]
       }
     ],
@@ -106,20 +109,8 @@
         "title": "How to get the AI pop-ups in your Google Docs to go away",
         "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
         "source": "TechCrunch",
-        "time_ago": "11h ago",
+        "time_ago": "1d ago",
         "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "covered_by": [
-          "Ars Technica",
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "source": "TechCrunch",
-        "time_ago": "7d ago",
-        "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
         "covered_by": [
           "Ars Technica",
           "TechCrunch",
@@ -130,11 +121,22 @@
         "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "source": "TechCrunch",
-        "time_ago": "2d ago",
+        "time_ago": "3d ago",
         "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
         "covered_by": [
           "Ars Technica",
           "TechCrunch"
+        ]
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "source": "TechCrunch",
+        "time_ago": "2d ago",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "covered_by": [
+          "TechCrunch",
+          "The Verge"
         ]
       }
     ],
@@ -143,19 +145,8 @@
         "title": "How to get the AI pop-ups in your Google Docs to go away",
         "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
         "source": "TechCrunch",
-        "time_ago": "11h ago",
-        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-        "covered_by": [
-          "TechCrunch",
-          "The Verge"
-        ]
-      },
-      {
-        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-        "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-        "source": "TechCrunch",
         "time_ago": "1d ago",
-        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
@@ -165,11 +156,21 @@
         "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
         "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
         "source": "TechCrunch",
-        "time_ago": "1d ago",
+        "time_ago": "2d ago",
         "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
         "covered_by": [
           "TechCrunch",
           "The Verge"
+        ]
+      },
+      {
+        "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+        "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "source": "TechCrunch",
+        "time_ago": "8h ago",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "covered_by": [
+          "TechCrunch"
         ]
       }
     ]
